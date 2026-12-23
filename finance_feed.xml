@@ -4,128 +4,408 @@
         <title>Finance News Summary</title>
         <link>https://rss.snowtraces.com/finance_feed.xml</link>
         <description>Merged global finance news feed</description>
-        <lastBuildDate>Wed, 23 Dec 2026 06:23:39 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 14:11:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>Finance-RSS Generator</generator>
         <language>zh-CN</language>
         <item>
-            <title><![CDATA[Swiss Stocks Are Getting Expensive, Testing Their Haven Appeal]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-23/swiss-stocks-are-getting-expensive-testing-their-haven-appeal</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/swiss-stocks-are-getting-expensive-testing-their-haven-appeal</guid>
-            <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] The defensive tilt that made Switzerland’s stock market a winner in 2026 has also left it historically expensive, raising doubts about whether being a haven from the volatile AI trade is enough to sustain gains.]]></description>
+            <title><![CDATA[上周美国初请失业金人数没有变化]]></title>
+            <link>https://www.wsj.com/economy/jobs/u-s-jobless-claims-were-unchanged-last-week-09da0e4e?mod=rss_socialeconomyfeed</link>
+            <guid isPermaLink="false">https://www.wsj.com/economy/jobs/u-s-jobless-claims-were-unchanged-last-week-09da0e4e?mod=rss_socialeconomyfeed</guid>
+            <pubDate>Wed, 23 Dec 2026 14:06:00 GMT</pubDate>
+            <description><![CDATA[[WSJ] 美国劳工部表示，截至 12 月 19 日当周申请失业救济人数为 181,000 人，与前一周持平。  《华尔街日报》调查的经济学家预计新增失业救济人数将增至 19 万。]]></description>
         </item>
         <item>
-            <title><![CDATA[Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb</guid>
-            <pubDate>Wed, 23 Dec 2026 05:55:23 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Afghanistan said Pakistan conducted an airstrike on its eastern border region on Wednesday, killing 12 civilians and injuring many more, the second such strike in weeks.]]></description>
+            <title><![CDATA[美国11月耐用品订单降幅超预期]]></title>
+            <link>https://www.wsj.com/economy/u-s-durable-goods-orders-fall-more-than-expected-in-november-233c664e?mod=rss_socialeconomyfeed</link>
+            <guid isPermaLink="false">https://www.wsj.com/economy/u-s-durable-goods-orders-fall-more-than-expected-in-november-233c664e?mod=rss_socialeconomyfeed</guid>
+            <pubDate>Wed, 23 Dec 2026 14:02:00 GMT</pubDate>
+            <description><![CDATA[[WSJ] 美国商务部周三公布的数据显示，11 月份美国耐用品需求降幅超出预期。]]></description>
         </item>
         <item>
-            <title><![CDATA[Ex-Central Bank Chief Will Become Serbia’s Premier, Report Says]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1</guid>
-            <pubDate>Wed, 23 Dec 2026 05:16:06 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] A former governor of the National Bank of Serbia is set to lead the Balkan country’s next government following the ouster of the veteran leader Aleksandar Vucic and his party in October election, the regional broadcaster N1 reported early Wednesday.]]></description>
+            <title><![CDATA[第三次预估美国第三季度 GDP 增长 4.3%]]></title>
+            <link>https://www.wsj.com/economy/central-banking/third-quarter-u-s-gdp-grew-at-4-3-in-third-estimate-91ffdc1a?mod=rss_socialeconomyfeed</link>
+            <guid isPermaLink="false">https://www.wsj.com/economy/central-banking/third-quarter-u-s-gdp-grew-at-4-3-in-third-estimate-91ffdc1a?mod=rss_socialeconomyfeed</guid>
+            <pubDate>Wed, 23 Dec 2026 14:00:00 GMT</pubDate>
+            <description><![CDATA[[WSJ] 美国商务部报告称，第三季度 GDP 经通胀调整后年增长率为 4.3%。 这与第二次预估持平，但高于 10 月份的初步预估 3.4%。]]></description>
         </item>
         <item>
-            <title><![CDATA[Louis Vuitton Faces Sales Drop in China]]></title>
-            <link>https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video</guid>
-            <pubDate>Wed, 23 Dec 2026 05:14:17 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Louis Vuitton is losing its grip on one of its most important markets, with sales in China tumbling. The downturn is putting fresh pressure on parent company LVMH and billionaire Bernard Arnault, who's now overseeing a rethink of the luxury brand's China strategy. Bloomberg’s Shirley Zhao explains further. (Source: Bloomberg)]]></description>
+            <title><![CDATA[加拿大 GDP 在 10 月份恢复增长后走弱]]></title>
+            <link>https://www.wsj.com/economy/canada-gdp-tracking-weaker-after-return-to-growth-in-october-e6f8ec8c?mod=rss_socialeconomyfeed</link>
+            <guid isPermaLink="false">https://www.wsj.com/economy/canada-gdp-tracking-weaker-after-return-to-growth-in-october-e6f8ec8c?mod=rss_socialeconomyfeed</guid>
+            <pubDate>Wed, 23 Dec 2026 13:53:00 GMT</pubDate>
+            <description><![CDATA[[WSJ] 加拿大统计局表示，10 月份国内生产总值环比增长 0.2%，部分弥补了上个月 0.3% 的萎缩。 该机构的预先数据显示 11 月份产出小幅下降 0.1%。]]></description>
         </item>
         <item>
-            <title><![CDATA[How Younger Wealth Is Reshaping Private Jet Travel]]></title>
-            <link>https://www.bloomberg.com/news/videos/2026-12-23/how-younger-wealth-is-reshaping-private-jet-travel-video</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-23/how-younger-wealth-is-reshaping-private-jet-travel-video</guid>
-            <pubDate>Wed, 23 Dec 2026 05:13:24 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] A new generation of wealthy travelers is transforming private aviation, prioritizing flexibility, connectivity and family experiences over aircraft ownership. With 47 percent of VistaJet’s first-time private flyers now under 45 years of age, Vista’s investment in the Challenger 3500 reflects evolving demand for more personalized and efficient travel. VistaJet US President Leona Qi speaks with Yvonne Man on "Insight with Haslinda Amin." (Source: Bloomberg)]]></description>
+            <title><![CDATA[Compass Pathways Plc股价上涨，FDA受理COMP360治疗抑郁症的新药申请]]></title>
+            <link>https://cn.investing.com/news/stock-market-news/article-93CH-3726469</link>
+            <guid isPermaLink="false">https://cn.investing.com/news/stock-market-news/article-93CH-3726469</guid>
+            <pubDate>Wed, 23 Dec 2026 13:50:26 GMT</pubDate>
+            <description><![CDATA[[英为财情] ]]></description>
         </item>
         <item>
-            <title><![CDATA[Japan’s Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth]]></title>
+            <title><![CDATA[经济数据公布后美国股指期货回吐涨幅 - 路透]]></title>
+            <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 13:41:43 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 经济数据公布后美国股指期货回吐涨幅 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[阿布扎比 IRH 将向 Essar 能源业务投资 12.5 亿美元]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-energy-business</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-energy-business</guid>
+            <pubDate>Wed, 23 Dec 2026 13:41:37 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 总部位于阿布扎比的国际资源控股公司的贸易部门同意向埃萨集团的能源业务投资 12.5 亿美元，其中包括英国的斯坦洛炼油厂。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[2026年飙升745%！从“新冠弃儿”到“涨幅王”，Moderna(MRNA.US)为何成标普500最牛股？]]></title>
+            <link>https://cn.investing.com/news/stock-market-news/article-3726458</link>
+            <guid isPermaLink="false">https://cn.investing.com/news/stock-market-news/article-3726458</guid>
+            <pubDate>Wed, 23 Dec 2026 13:37:19 GMT</pubDate>
+            <description><![CDATA[[英为财情] ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Yorkville Ives看高SpaceX(SPCX.US)至250美元!星舰试飞成功证明执行能力 AI业务强化增长潜力]]></title>
+            <link>https://cn.investing.com/news/stock-market-news/article-3726459</link>
+            <guid isPermaLink="false">https://cn.investing.com/news/stock-market-news/article-3726459</guid>
+            <pubDate>Wed, 23 Dec 2026 13:37:19 GMT</pubDate>
+            <description><![CDATA[[英为财情] ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[百胜中国(09987)12月22日斥资849.75万港元回购2.09万股]]></title>
+            <link>https://cn.investing.com/news/stock-market-news/article-3726450</link>
+            <guid isPermaLink="false">https://cn.investing.com/news/stock-market-news/article-3726450</guid>
+            <pubDate>Wed, 23 Dec 2026 13:37:13 GMT</pubDate>
+            <description><![CDATA[[英为财情] ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[双登股份(06960)12月23日斥资约15.1万港元回购3.5万股]]></title>
+            <link>https://cn.investing.com/news/stock-market-news/article-3726451</link>
+            <guid isPermaLink="false">https://cn.investing.com/news/stock-market-news/article-3726451</guid>
+            <pubDate>Wed, 23 Dec 2026 13:37:13 GMT</pubDate>
+            <description><![CDATA[[英为财情] ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[英集芯(688209.SH)拟6.48亿元取得亿芯源半导体控股权 其专注于高速光通信芯片等产品]]></title>
+            <link>https://cn.investing.com/news/stock-market-news/article-3726452</link>
+            <guid isPermaLink="false">https://cn.investing.com/news/stock-market-news/article-3726452</guid>
+            <pubDate>Wed, 23 Dec 2026 13:37:13 GMT</pubDate>
+            <description><![CDATA[[英为财情] ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[兴发铝业(00098)12月23日斥资2.3万港元回购5000股]]></title>
+            <link>https://cn.investing.com/news/stock-market-news/article-3726453</link>
+            <guid isPermaLink="false">https://cn.investing.com/news/stock-market-news/article-3726453</guid>
+            <pubDate>Wed, 23 Dec 2026 13:37:13 GMT</pubDate>
+            <description><![CDATA[[英为财情] ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[永达汽车(03669)12月23日斥资91.58万港元回购200万股]]></title>
+            <link>https://cn.investing.com/news/stock-market-news/article-3726454</link>
+            <guid isPermaLink="false">https://cn.investing.com/news/stock-market-news/article-3726454</guid>
+            <pubDate>Wed, 23 Dec 2026 13:37:13 GMT</pubDate>
+            <description><![CDATA[[英为财情] ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[安集科技(688019.SH)：科创半导体ETF华夏持股比例增至7.97%]]></title>
+            <link>https://cn.investing.com/news/stock-market-news/article-3726455</link>
+            <guid isPermaLink="false">https://cn.investing.com/news/stock-market-news/article-3726455</guid>
+            <pubDate>Wed, 23 Dec 2026 13:37:13 GMT</pubDate>
+            <description><![CDATA[[英为财情] ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[招商轮船(601872.SH)拟新建7艘纽卡斯尔型散货船]]></title>
+            <link>https://cn.investing.com/news/stock-market-news/article-3726456</link>
+            <guid isPermaLink="false">https://cn.investing.com/news/stock-market-news/article-3726456</guid>
+            <pubDate>Wed, 23 Dec 2026 13:37:13 GMT</pubDate>
+            <description><![CDATA[[英为财情] ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[奥驰亚、日本烟草在“最终”帝国竞标中出价 300 亿英镑]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final</guid>
+            <pubDate>Wed, 23 Dec 2026 13:31:43 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 奥驰亚集团和日本烟草公司最终提出以 300 亿英镑（合 383 亿美元）收购英国烟草公司帝国品牌有限公司的最终要约，这可能是该行业十年来最大的交易。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[美国股市期货稳定，交易者等待关键的个人消费支出通胀数据]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print</guid>
+            <pubDate>Wed, 23 Dec 2026 13:22:28 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 美国股指期货周三小幅走高，英伟达和其他芯片制造商的股价从前一天的跌幅中企稳，交易员等待关键的通胀数据。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[特朗普表示没有立即对伊朗采取计划后油价下跌 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 13:04:05 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 特朗普表示没有立即对伊朗采取计划后油价下跌 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[卡尔·伊坎的净资产暴跌令不良债务基金陷入困境]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/carl-icahn-s-net-worth-collapse-has-distressed-debt-funds-circling</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/carl-icahn-s-net-worth-collapse-has-distressed-debt-funds-circling</guid>
+            <pubDate>Wed, 23 Dec 2026 13:00:32 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 这位 90 岁的企业掠夺者正受到债权人的挤压，但他正在反击。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[今日美国股票期货：Hub Group、MP Materials、KB Home、SpaceX]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-today-hub-group-mp-materials-kb-home-spacex</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-today-hub-group-mp-materials-kb-home-spacex</guid>
+            <pubDate>Wed, 23 Dec 2026 12:58:40 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 在通胀数据公布之前，美国股指期货走高。 纽约上午 7:53，标准普尔 500 指数合约上涨 0.2%。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[土耳其将向北约盟国罗马尼亚出售军舰和无人机防御系统]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/turkey-to-sell-warship-drone-defenses-to-nato-ally-romania</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/turkey-to-sell-warship-drone-defenses-to-nato-ally-romania</guid>
+            <pubDate>Wed, 23 Dec 2026 12:47:34 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 据知情人士透露，土耳其将为其北大西洋公约组织盟友罗马尼亚建造第二艘军舰，并向其出售低空防空系统，以应对无人机威胁。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[芬兰战斗机击落疑似“无人机” - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 12:35:26 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 芬兰战斗机击落疑似“无人机”路透社]]></description>
+        </item>
+        <item>
+            <title><![CDATA[有史以来最糟糕的破产债务交易在 2026 年即将到来]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/the-worst-bankruptcy-debt-trade-ever-was-cemented-days-into-2026</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/the-worst-bankruptcy-debt-trade-ever-was-cemented-days-into-2026</guid>
+            <pubDate>Wed, 23 Dec 2026 12:30:00 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 从几乎所有方面来说，这都是“花大钱买坏钱”的定义。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[肯尼亚埃博拉疫情倒计时42天后宣布结束 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTR2TWtnVjZSYl9LVWNleTNaSkxCaUVmWkExUmg0Q3NGSHlkb010eV9jN19CUGktckJwZndsYW1aNjVKM3JFdnhic3YzN3lQWGIyMkR5ZUkwaDBrcDVqUjdIVUpNUF9mWEttc0dqanBPT0ZEQ0xmb21fN2hidzQyRXhscjB1T1pQRWF4RGl6X2htdEVqV1BlY2ZFbG5BcGtzUG1DRVUxVkJDTEdLX0k5ZjdrMk5OWHdIQXRSYTRvc1B6QVVFUjFJ?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTR2TWtnVjZSYl9LVWNleTNaSkxCaUVmWkExUmg0Q3NGSHlkb010eV9jN19CUGktckJwZndsYW1aNjVKM3JFdnhic3YzN3lQWGIyMkR5ZUkwaDBrcDVqUjdIVUpNUF9mWEttc0dqanBPT0ZEQ0xmb21fN2hidzQyRXhscjB1T1pQRWF4RGl6X2htdEVqV1BlY2ZFbG5BcGtzUG1DRVUxVkJDTEdLX0k5ZjdrMk5OWHdIQXRSYTRvc1B6QVVFUjFJ?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 12:23:55 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 倒计时 42 天后肯尼亚宣布埃博拉疫情结束 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[美国农民生物燃料的胜利并不意味着战斗结束]]></title>
+            <link>https://www.bloomberg.com/news/newsletters/2026-12-23/us-farmers-biofuels-win-doesn-t-mean-fight-is-over</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/newsletters/2026-12-23/us-farmers-biofuels-win-doesn-t-mean-fight-is-over</guid>
+            <pubDate>Wed, 23 Dec 2026 12:19:57 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 参议院上周通过了一项重要的农业法案，但高乙醇汽油销售的障碍仍然存在。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[墨西哥通胀飙升至两年高位，测试墨西哥银行]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico</guid>
+            <pubDate>Wed, 23 Dec 2026 12:17:17 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 墨西哥的年度通胀率在 12 月初加速至两年来的最高水平，这对于承诺长期维持利率稳定的政策制定者来说是一个潜在的危险信号。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[美国通胀数据是美联储押注美元的关键]]></title>
+            <link>https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video</guid>
+            <pubDate>Wed, 23 Dec 2026 12:11:08 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 彭博社的 Morwenna Coniam 与 A​​nna Edwards 和 Tom Mackenzie 讨论了对美国 PCE 报告的预期。 她在彭博社的“开盘交易”中发表讲话。  （来源：彭博社）]]></description>
+        </item>
+        <item>
+            <title><![CDATA[丹格特炼油厂考虑提高自由流通量以满足新的交易所规则]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/dangote-refinery-weighs-free-float-boost-to-meet-new-bourse-rule</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/dangote-refinery-weighs-free-float-boost-to-meet-new-bourse-rule</guid>
+            <pubDate>Wed, 23 Dec 2026 12:06:05 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 丹格特石油炼油和石化 FZE 正在考虑如何增加公众持股数量，以遵守尼日利亚证券交易所下个月推出的更严格的上市要求。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[沙特阿拉伯将出售 Al Ittihad 和 Al Riyadh 足球俱乐部的股份]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/saudi-arabia-set-to-sell-stakes-in-al-ittihad-al-riyadh-football-clubs</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/saudi-arabia-set-to-sell-stakes-in-al-ittihad-al-riyadh-football-clubs</guid>
+            <pubDate>Wed, 23 Dec 2026 12:04:58 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 据阿沙克·彭博社报道，沙特阿拉伯正接近出售另外两家国内足球俱乐部的股份，随着沙特重新调整支出重点，加大吸引投资者的力度。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[阿波罗即将成为切尔西足球俱乐部的主要贷款人]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/apollo-nears-deal-to-become-chelsea-fc-s-main-lender</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/apollo-nears-deal-to-become-chelsea-fc-s-main-lender</guid>
+            <pubDate>Wed, 23 Dec 2026 12:01:25 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 据知情人士透露，全球最大的私人资本提供商之一阿波罗全球管理公司即将达成协议，成为切尔西足球俱乐部的主要贷款人。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[欧洲央行现金成本上升信号回归疫情前常态]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/rising-cost-of-ecb-cash-signals-return-to-pre-covid-normality</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/rising-cost-of-ecb-cash-signals-return-to-pre-covid-normality</guid>
+            <pubDate>Wed, 23 Dec 2026 11:53:07 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 德国商业银行和加拿大皇家银行资本市场表示，随着大流行时期的刺激措施的解除，银行向欧洲央行寻求十年来最多的欧元是该地区货币市场回归正常的迹象。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[随着麻疹在富裕国家卷土重来，罗马尼亚的未来前景严峻 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzBYeDl3azJlVzFaaHRXaEpfNDVFUHpWUDZoZzRSZnJKNzQ5UEt2LUtEVUoxUVRVVVFibEZsLWNHTTRJSE1aVTl2LVhWSFJSeW9VWkhHWm1ZTlh4ZG9FWVpYd1Z5ajgtaDR4WmlzMGNwc1Rsd1Q0UWRHeTNwR21zS0xkUXZ1ZGpKZTNMbDZSdGxsdnpOc2tmdHpIRzI0NzJEdzR4VGVrY0twVEpuajdZZW55VkFIR1N6T0NEY2JMRkN4TkVJQ1FHSW5QMXo?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzBYeDl3azJlVzFaaHRXaEpfNDVFUHpWUDZoZzRSZnJKNzQ5UEt2LUtEVUoxUVRVVVFibEZsLWNHTTRJSE1aVTl2LVhWSFJSeW9VWkhHWm1ZTlh4ZG9FWVpYd1Z5ajgtaDR4WmlzMGNwc1Rsd1Q0UWRHeTNwR21zS0xkUXZ1ZGpKZTNMbDZSdGxsdnpOc2tmdHpIRzI0NzJEdzR4VGVrY0twVEpuajdZZW55VkFIR1N6T0NEY2JMRkN4TkVJQ1FHSW5QMXo?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 11:37:12 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 随着麻疹在富裕国家卷土重来，罗马尼亚的未来前景严峻 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[美国的经济制裁并未吓倒其全球对手]]></title>
+            <link>https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f?mod=rss_socialeconomyfeed</link>
+            <guid isPermaLink="false">https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f?mod=rss_socialeconomyfeed</guid>
+            <pubDate>Wed, 23 Dec 2026 11:36:00 GMT</pubDate>
+            <description><![CDATA[[WSJ] 关于投资、财富管理业务等方面的一些最佳分析和见解。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[PCE通胀证实美联储加息前景，国债稳定]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data</guid>
+            <pubDate>Wed, 23 Dec 2026 11:33:12 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 美联储首选通胀指标略高于经济学家预期后，国债窄幅波动，巩固了债券市场明年进一步加息的前景。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[瑞士巴塞尔在麻疹爆发后隔离了数十人 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnJSX3Z1b3hKWnhTYlNBVkpUMnJpb0w1a3YtR2xyWS0tTmlrWlp1dlBYSHpuMjVJdndLVUY4eEVXVmpZcW9GQzVkSmpyYzRoLTRfLXlsYlA0b2FzTWZ6bzV2THZpZGNnaVNOUE5jYTFsMnpTLVljek9QdlE3WkxrVHhVTEoxcktDQ25jSUNZNU1LbzhLcF94a1c5R2hyZU03WFhzeGNGRVlMVFVvWU11XzdfdzFTYWVGWTNkVDFqdEgtYjc4LThWdTdRY0w?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnJSX3Z1b3hKWnhTYlNBVkpUMnJpb0w1a3YtR2xyWS0tTmlrWlp1dlBYSHpuMjVJdndLVUY4eEVXVmpZcW9GQzVkSmpyYzRoLTRfLXlsYlA0b2FzTWZ6bzV2THZpZGNnaVNOUE5jYTFsMnpTLVljek9QdlE3WkxrVHhVTEoxcktDQ25jSUNZNU1LbzhLcF94a1c5R2hyZU03WFhzeGNGRVlMVFVvWU11XzdfdzFTYWVGWTNkVDFqdEgtYjc4LThWdTdRY0w?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 10:37:39 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 瑞士巴塞尔在麻疹爆发后隔离了数十人 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[@greg.ip 写道，将医疗保险扩展到所有人并不能解决导致美国医疗成本如此之高的根本因素]]></title>
+            <link>https://www.wsj.com/health/healthcare/the-uncomfortable-economic-truth-behind-medicare-for-all-79c39735?mod=rss_socialeconomyfeed</link>
+            <guid isPermaLink="false">https://www.wsj.com/health/healthcare/the-uncomfortable-economic-truth-behind-medicare-for-all-79c39735?mod=rss_socialeconomyfeed</guid>
+            <pubDate>Wed, 23 Dec 2026 10:30:00 GMT</pubDate>
+            <description><![CDATA[[WSJ] 它不是保险公司，不是自付费用，甚至不是价格。 由于美国人消耗大量医疗保健，医疗支出正在上升。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[英国《金融时报》称香港民主活动人士黎智英住院 - 路透]]></title>
+            <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2xraC0zNWtnSGdNaC1XTE9LUWhZRHBjbTJKbkFTWksyWFh4bzl5bkVNOERWdnNJOWdjSkZsenRVWGdSMUppNDNwY2xRZXNnMnpYY2RMOExycEcta1V3MUs5V3VNcVJoNmJtSGhRcHNTVUt3SjBFdHd4cU50U1BvYmhweHVBNnRMdlVwN3U4REJWcnlrQ2xJWnJNaFNTYTRoMnp5Q3dCZ1M5TTFaZHhvU1hvamNFVFpaTkVlbkdhVE9xMVZSMm5pdHNn?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2xraC0zNWtnSGdNaC1XTE9LUWhZRHBjbTJKbkFTWksyWFh4bzl5bkVNOERWdnNJOWdjSkZsenRVWGdSMUppNDNwY2xRZXNnMnpYY2RMOExycEcta1V3MUs5V3VNcVJoNmJtSGhRcHNTVUt3SjBFdHd4cU50U1BvYmhweHVBNnRMdlVwN3U4REJWcnlrQ2xJWnJNaFNTYTRoMnp5Q3dCZ1M5TTFaZHhvU1hvamNFVFpaTkVlbkdhVE9xMVZSMm5pdHNn?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 10:29:53 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 英国《金融时报》称，香港民主活动人士黎智英住院治疗 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[日经新闻称，丰田与日产正在就发动机供应和资本合作进行谈判 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M0t4bnF6bkRzU0Q1eVh2bHBsWkZWWDdYQ0NXX1NyZEwtV3VTNHZYakVtRVUxMG9JWWVuajdCb3N5RFNrUmp0RG9BTXRWNERYOWlCRjVab2hmZlRNSXg?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M0t4bnF6bkRzU0Q1eVh2bHBsWkZWWDdYQ0NXX1NyZEwtV3VTNHZYakVtRVUxMG9JWWVuajdCb3N5RFNrUmp0RG9BTXRWNERYOWlCRjVab2hmZlRNSXg?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 10:12:45 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 日经新闻称，丰田和日产正在就发动机供应和资本合作进行谈判 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[受银行股和工业股的提振，欧洲股市触及两周高点； 油滑 - 路透社]]></title>
+            <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2RaS2dVUVBzb0ZiQzRmaGhVbTNYamJvMjJYWjNidmkycHFZR1VPQldLUWhGeHhiZU9QSUY5RHVhY3QwY0JPc1ZRbVp5Vm8tcHJhWi0zRzl6SnVjU2paaGtYZXQ5QTJIbF9GeWZWLWtxbGxvbXVfaXIwLWJVTzlnN2h2ekJnRVlhT1o5VWh2Z0gxNzNfb2JOLXQzLXdYNlVJb3o3TlZR?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2RaS2dVUVBzb0ZiQzRmaGhVbTNYamJvMjJYWjNidmkycHFZR1VPQldLUWhGeHhiZU9QSUY5RHVhY3QwY0JPc1ZRbVp5Vm8tcHJhWi0zRzl6SnVjU2paaGtYZXQ5QTJIbF9GeWZWLWtxbGxvbXVfaXIwLWJVTzlnN2h2ekJnRVlhT1o5VWh2Z0gxNzNfb2JOLXQzLXdYNlVJb3o3TlZR?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 09:58:01 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 受银行股和工业股的提振，欧洲股市触及两周高点； 石油泄漏 路透社]]></description>
+        </item>
+        <item>
+            <title><![CDATA[俄罗斯法院因乌克兰相关叛国罪判处前自由欧洲电台记者 13 年监禁 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWjdQUjhlaHNZSTdzUzZ4TWx4dTBMYzE1akZmQmFWaTRGQ1ZweU5zR3FVS2NHa2lCZndVZF9lcVg5X05WWURIR3lGN2t6N1h1Yzc5LWVtMnZPUElBMVB6amJ3YzB3eDdCQnBBaGJUa252OTBiMUFBd0lfd0o3STI3eUY3VThBYTNCRmxLTVZvNXpqMjlFZEdFWm9FWFFHNklsYTRpc3NwR1dUVVdaUmtyMlpDS3B3UEd0TUlYdEZlZ0Ntb1JxZ3FIUUtEZlhyME1L?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWjdQUjhlaHNZSTdzUzZ4TWx4dTBMYzE1akZmQmFWaTRGQ1ZweU5zR3FVS2NHa2lCZndVZF9lcVg5X05WWURIR3lGN2t6N1h1Yzc5LWVtMnZPUElBMVB6amJ3YzB3eDdCQnBBaGJUa252OTBiMUFBd0lfd0o3STI3eUY3VThBYTNCRmxLTVZvNXpqMjlFZEdFWm9FWFFHNklsYTRpc3NwR1dUVVdaUmtyMlpDS3B3UEd0TUlYdEZlZ0Ntb1JxZ3FIUUtEZlhyME1L?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 09:55:03 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 俄罗斯法院因乌克兰相关叛国罪判处前自由欧洲电台记者 13 年监禁 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[IEA负责人告诉英国《金融时报》，美伊战争引发能源市场的深刻转变 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 08:43:31 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] IEA 负责人告诉英国《金融时报》，美伊战争引发能源市场的深刻转变 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[美国国债稳定，欧洲债券收益率大多先于美国数据走高]]></title>
+            <link>https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_socialeconomyfeed</link>
+            <guid isPermaLink="false">https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_socialeconomyfeed</guid>
+            <pubDate>Wed, 23 Dec 2026 08:38:00 GMT</pubDate>
+            <description><![CDATA[[WSJ] 美国国债收益率几乎没有变化，而欧洲国债收益率大多小幅走高，因投资者期待美国个人消费支出数据。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[“继续，让我开心”以及克林特·伊斯特伍德角色的其他名言 - 路透社]]></title>
+            <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjVMNGdjcUR2aXM1LXVwdTNnVWhHZzFEajFnc2wxNGNDUmYxQk45SDRrTUJxZEM5bFJqS2I1bU9FdWVWcEp4WElIRXVLTm1zN0NfSTBELVo2cG1NOHdOOWZZcHZ2ZXFIMVpCaG1lY01VSy1ib1B3aXdybXZuWjZKbm5rZ3NFM1dXNnlYYjZ3TDdBVVFjelFKUXJWeXVGNk5BZC1PTEo3VENlbWZYaEJWV0xtSjRid1phV0E?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjVMNGdjcUR2aXM1LXVwdTNnVWhHZzFEajFnc2wxNGNDUmYxQk45SDRrTUJxZEM5bFJqS2I1bU9FdWVWcEp4WElIRXVLTm1zN0NfSTBELVo2cG1NOHdOOWZZcHZ2ZXFIMVpCaG1lY01VSy1ib1B3aXdybXZuWjZKbm5rZ3NFM1dXNnlYYjZ3TDdBVVFjelFKUXJWeXVGNk5BZC1PTEo3VENlbWZYaEJWV0xtSjRid1phV0E?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 08:32:18 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] “继续，让我开心”以及克林特·伊斯特伍德角色的其他名言 路透社]]></description>
+        </item>
+        <item>
+            <title><![CDATA[石油回调提振周期性股票，欧洲股市扩大涨幅]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil</guid>
+            <pubDate>Wed, 23 Dec 2026 08:22:36 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 欧洲股市连续第五个交易日延续涨势，其中周期性板块在油价回落后表现最佳。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[对好莱坞巨星克林特·伊斯特伍德去世的反应 - 路透社]]></title>
+            <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGNta1ZiVVpOUTJLUVIxc3FTRXR2MF83NC1qTGxQNWxsT2w2cmd2Q3ZrYkMyQ3dLTzUzVnppRFR4VkJvc1lLQjNteGRTWWk5amkxaC1UeWxCbHBTRndOWlFRX3JFeDRHYll3Yk1DM04wejgtVFpqTmdSLTB0bTI0NTNoRE93MjM0bGFMdzRCcmx4SUlFY210dTJmQmJVdVZiZ3NxSWNLYkg?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGNta1ZiVVpOUTJLUVIxc3FTRXR2MF83NC1qTGxQNWxsT2w2cmd2Q3ZrYkMyQ3dLTzUzVnppRFR4VkJvc1lLQjNteGRTWWk5amkxaC1UeWxCbHBTRndOWlFRX3JFeDRHYll3Yk1DM04wejgtVFpqTmdSLTB0bTI0NTNoRE93MjM0bGFMdzRCcmx4SUlFY210dTJmQmJVdVZiZ3NxSWNLYkg?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 08:14:41 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 对好莱坞伟大人物克林特·伊斯特伍德去世的反应 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[随着宽松空间的出现，泰国央行维持利率稳定]]></title>
+            <link>https://www.wsj.com/economy/central-banking/bank-of-thailand-keeps-policy-rate-unchanged-6267f0c5?mod=rss_socialeconomyfeed</link>
+            <guid isPermaLink="false">https://www.wsj.com/economy/central-banking/bank-of-thailand-keeps-policy-rate-unchanged-6267f0c5?mod=rss_socialeconomyfeed</guid>
+            <pubDate>Wed, 23 Dec 2026 08:07:00 GMT</pubDate>
+            <description><![CDATA[[WSJ] 泰国央行连续第五次会议维持利率不变，尽管物价压力不断上升，但政策制定者仍寻求支持脆弱的经济增长。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[由于美国排除立即打击伊朗的可能性，欧洲天然气价格下跌]]></title>
+            <link>https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran</guid>
+            <pubDate>Wed, 23 Dec 2026 07:51:04 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 美国总统唐纳德·特朗普表示，尽管中东油轮袭击升级，但没有立即计划袭击伊朗，欧洲天然气价格跌至八月以来的最低水平。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[著名硬汉演员、奥斯卡获奖导演克林特·伊斯特伍德去世，享年 96 岁 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 07:48:51 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 著名硬汉演员、奥斯卡获奖导演克林特·伊斯特伍德去世，享年 96 岁 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[专家们对“莫斯科埃菲尔铁塔”的修复计划存在分歧，未来面临不确定性 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUzlPTWdiVTZHSHRwSklCQkdnU0VoV0EycVl2YmxkLUdqV2dQM3FVWVJhbTVDWl9MWmNDZzE1S3BqZ1NsM3ZKNkh3MDU4cEpob1VZbWZDT3N6cGlTVnYxdldIY3JiOUg4RmRCTnUzWGNDaE5BeC1xeVBkN0JTcWZTSWVmd1pzS3FBVTZ6cXh3UVM1LXhoYllNOUJGSnM3aWNpQ2Q1N0J0bjFwOGlpWGpudmdCajA0RUhsOTIwWEFiNC14UXpWTE95SHMzTjN2MWlq?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUzlPTWdiVTZHSHRwSklCQkdnU0VoV0EycVl2YmxkLUdqV2dQM3FVWVJhbTVDWl9MWmNDZzE1S3BqZ1NsM3ZKNkh3MDU4cEpob1VZbWZDT3N6cGlTVnYxdldIY3JiOUg4RmRCTnUzWGNDaE5BeC1xeVBkN0JTcWZTSWVmd1pzS3FBVTZ6cXh3UVM1LXhoYllNOUJGSnM3aWNpQ2Q1N0J0bjFwOGlpWGpudmdCajA0RUhsOTIwWEFiNC14UXpWTE95SHMzTjN2MWlq?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 07:15:43 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 修复计划专家意见不一，“莫斯科埃菲尔铁塔”未来面临不确定性 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[迪拜开发商 Azizi 称将寻求 9 亿美元融资]]></title>
+            <link>https://www.bloomberg.com/news/videos/2026-12-23/dubai-developer-azizi-said-to-explore-900m-financing-video</link>
+            <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-23/dubai-developer-azizi-said-to-explore-900m-financing-video</guid>
+            <pubDate>Wed, 23 Dec 2026 06:51:58 GMT</pubDate>
+            <description><![CDATA[[Bloomberg] 彭博社获悉，迪拜房地产开发商 Azizi 正在与渣打银行合作，可能借款约 9 亿美元。 该债务将帮助资助一个重大项目并为现有设施再融资。   扎伊纳布·法塔赫 (Zainab Fattah) 在《中东和非洲地平线》中进行了解释。  （来源：彭博社）]]></description>
+        </item>
+        <item>
+            <title><![CDATA[投资者称2027年美元可能再次令空头措手不及 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMingFBVV95cUxPUFFzMUkwazRwM0xMa0FpNkduZGNNVnhJbHV2QWFBQVl3N3VwZDRTN25vdVZUbzZGd0lsUVlHRWFxX3VyTmtjVWFscWszMFc5UE9BaE9iRkhHWmt2dnRrZ2dTZXZKNm5QRng1VlRfdFZyWEJKeXZKeTZnbUdBNVluSjdFRWlSbmMxeGNjU1dHRXZVU3ZlRGhnbEsyRFFVUQ?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMingFBVV95cUxPUFFzMUkwazRwM0xMa0FpNkduZGNNVnhJbHV2QWFBQVl3N3VwZDRTN25vdVZUbzZGd0lsUVlHRWFxX3VyTmtjVWFscWszMFc5UE9BaE9iRkhHWmt2dnRrZ2dTZXZKNm5QRng1VlRfdFZyWEJKeXZKeTZnbUdBNVluSjdFRWlSbmMxeGNjU1dHRXZVU3ZlRGhnbEsyRFFVUQ?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 06:48:42 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 投资者称2027年美元可能再次令空头措手不及 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[太平洋岛屿厄尔尼诺现象加剧干旱，促使澳大利亚和新西兰提供援助 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMixgFBVV95cUxQYXBPYUR1bW5OQ1BkQlV5dUNXRUg2VzJkTzMxWmVSdTBXSmpRTFo1a19FRHJUVVA1MVlFenN3dm9YWVA0YjBPd3RtOEdZakx4OE8zaVJmSEtvTUwySFpQdERUSk5Odm5Ya0dVTnZObXY2b0tGLVF3Yy00OVJKa1VweVhzRTZlVkJxbmZJblRrOXNHaENNOWlrSTlVeDNFLWx1anZsVkx6OFJiQmZBbkljRGNBRV9oMXl0TVRtTEd4YWdSQ0ZIeFE?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixgFBVV95cUxQYXBPYUR1bW5OQ1BkQlV5dUNXRUg2VzJkTzMxWmVSdTBXSmpRTFo1a19FRHJUVVA1MVlFenN3dm9YWVA0YjBPd3RtOEdZakx4OE8zaVJmSEtvTUwySFpQdERUSk5Odm5Ya0dVTnZObXY2b0tGLVF3Yy00OVJKa1VweVhzRTZlVkJxbmZJblRrOXNHaENNOWlrSTlVeDNFLWx1anZsVkx6OFJiQmZBbkljRGNBRV9oMXl0TVRtTEd4YWdSQ0ZIeFE?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 06:33:42 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 太平洋岛屿厄尔尼诺现象加剧干旱，促使澳大利亚和新西兰提供援助 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[日本高市制定创纪录的预算以解决生活成本、促进经济增长]]></title>
             <link>https://www.wsj.com/economy/central-banking/japans-takaichi-tees-up-record-budget-to-tackle-living-costs-boost-growth-69d55e21?mod=rss_socialeconomyfeed</link>
             <guid isPermaLink="false">https://www.wsj.com/economy/central-banking/japans-takaichi-tees-up-record-budget-to-tackle-living-costs-boost-growth-69d55e21?mod=rss_socialeconomyfeed</guid>
             <pubDate>Wed, 23 Dec 2026 05:12:00 GMT</pubDate>
-            <description><![CDATA[[WSJ] The record $939 billion budget reflects the administration’s efforts to move away from the country’s chronic reliance on large, midyear supplementary budgets.]]></description>
+            <description><![CDATA[[WSJ] 创纪录的 9,390 亿美元预算反映了政府为摆脱国家长期依赖大规模年中补充预算所做的努力。]]></description>
         </item>
         <item>
-            <title><![CDATA[Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96 - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5</guid>
-            <pubDate>Wed, 23 Dec 2026 04:58:58 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96  Reuters]]></description>
+            <title><![CDATA[中国京东向陷入困境的扫地机器人制造商Dreame注资 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxPUWdwLTRsc3RpOUFtR0duamV6U2lBZ0FDUEpLLWY2SzBwaFRuRTVLVHJSUTdMX21lOE5kR1B0NmtjU2F3LV84MHZVRzVJS2c0WGpCSGIwYW9qXzNlMHVJVHI2NTdFdGo1QnY4Sy1WTDJ1WWlkZTAyMU56U0VIcXFIbWZwa0NreTZnTHlWRXdTdHdHbTU0UzJZLWRldlZNWmMwX1dBTWs0OWpQNEoycWR1RW5JMFlWUjkzNUZ6NlFwLXlsVkd1ck83NXBn?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiygFBVV95cUxPUWdwLTRsc3RpOUFtR0duamV6U2lBZ0FDUEpLLWY2SzBwaFRuRTVLVHJSUTdMX21lOE5kR1B0NmtjU2F3LV84MHZVRzVJS2c0WGpCSGIwYW9qXzNlMHVJVHI2NTdFdGo1QnY4Sy1WTDJ1WWlkZTAyMU56U0VIcXFIbWZwa0NreTZnTHlWRXdTdHdHbTU0UzJZLWRldlZNWmMwX1dBTWs0OWpQNEoycWR1RW5JMFlWUjkzNUZ6NlFwLXlsVkd1ck83NXBn?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 04:51:43 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 中国京东向陷入困境的扫地机器人制造商 Dreame 注资 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[India’s Company Bond Rush Sets Stage for Record December Quarter]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter</guid>
-            <pubDate>Wed, 23 Dec 2026 04:40:10 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] India’s local-currency corporate bond market is heading for its record December-quarter sales as companies race to lock in borrowing costs in anticipation of further monetary tightening and higher yields.]]></description>
+            <title><![CDATA[丰田计划在2027年生产1000万辆汽车，计划对日本工厂进行检修 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGpXR3ZFSlF4eWdHMTlOb0lmY3NiQWQ3Wk5iZjdLQ0J3UDZoNzRVWUg5Z28tSUtsang1LUlSN0p2bng4NTZmRHY5aDVQSnF6T1hKWGdCdmVwRTlzV2ZPeTNHWUN2b19nUVg0djY2LWVxQU5Wc1phRWRBVElTTFViT2RXcFVEY3h1b3A5dFRKNnktQ2lkN0NPd0Y4WHR2YzdNMkFxbjA1VEdLazloYWNyS0tGVG44WXQyTWtyQ1hfdjVhcnFoMlJ6S21pNkM?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGpXR3ZFSlF4eWdHMTlOb0lmY3NiQWQ3Wk5iZjdLQ0J3UDZoNzRVWUg5Z28tSUtsang1LUlSN0p2bng4NTZmRHY5aDVQSnF6T1hKWGdCdmVwRTlzV2ZPeTNHWUN2b19nUVg0djY2LWVxQU5Wc1phRWRBVElTTFViT2RXcFVEY3h1b3A5dFRKNnktQ2lkN0NPd0Y4WHR2YzdNMkFxbjA1VEdLazloYWNyS0tGVG44WXQyTWtyQ1hfdjVhcnFoMlJ6S21pNkM?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 04:14:10 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 丰田计划在 2027 年生产 1000 万辆汽车，计划对日本工厂进行大修 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Soybeans Rise on Brazil Weather During Choppy Christmas Trade]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade</guid>
-            <pubDate>Wed, 23 Dec 2026 04:26:32 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Soybeans recovered some losses – after falling more than 2% on Tuesday – on expectations that hot and dry weather in Brazil could boost demand for US exports.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Trump Signals Skepticism With 10 Days to Sign or Veto US Chip Bill]]></title>
-            <link>https://www.bloomberg.com/news/videos/2026-12-23/the-asia-trade-12-23-2026-video</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-23/the-asia-trade-12-23-2026-video</guid>
-            <pubDate>Wed, 23 Dec 2026 04:17:35 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] "Bloomberg: The Asia Trade" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. (Source: Bloomberg)]]></description>
-        </item>
-        <item>
-            <title><![CDATA[This year underscored a challenging reality for China: Industrial strength isn’t enough to fix its wider economic troubles]]></title>
-            <link>https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_socialeconomyfeed</link>
-            <guid isPermaLink="false">https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_socialeconomyfeed</guid>
-            <pubDate>Wed, 23 Dec 2026 04:00:00 GMT</pubDate>
-            <description><![CDATA[[WSJ] Exports powered growth in 2026, but property-market woes and an investment crunch dragged on the economy.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Thai Startup’s IPO Defies Worst Listing Slump in 24 Years]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years</guid>
-            <pubDate>Wed, 23 Dec 2026 03:53:06 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Thailand’s first venture capital-backed startup to go public is offering a rare bright spot for a stock market where new listings have fallen to the lowest level in at least 24 years despite a double-digit rally in equities.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite</guid>
-            <pubDate>Wed, 23 Dec 2026 03:49:04 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Industrial metals fell as renewed concerns over US restrictions on chip exports dampened risk appetite across financial markets.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[India Rupee Extends Slide as Oil Rebounds, Inflows Slow]]></title>
-            <link>https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow</guid>
-            <pubDate>Wed, 23 Dec 2026 02:35:16 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] The rupee fell for the fifth straight day, its longest losing streak in more than three months.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet</guid>
-            <pubDate>Wed, 23 Dec 2026 02:04:54 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Markets are now fully pricing in another interest-rate increase from Taiwan’s central bank by the end of 2027, a shift from before last week’s policy decision, when expectations centered largely on a one-off hike.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Oil prices fall slightly after Trump says no Iran attack plan - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5</guid>
-            <pubDate>Wed, 23 Dec 2026 01:58:06 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Oil prices fall slightly after Trump says no Iran attack plan  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Clint Eastwood has died, aged 96, New York Times reports - Reuters]]></title>
+            <title><![CDATA[据《纽约时报》报道，克林特·伊斯特伍德去世，享年 96 岁 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmhvUjJfVXFzRlVUam41U3RKX2dxbGUtcEpfcm5pWURBN25ULVNuQnJsb29kdjU5QU1iTlEwTWVRbHB1a1psTU9pczBkNFJWeUhJcnRvVVBFaWlmVW5nNUxDSkZhT3dRM2hMM1NOV3c4cm5FZ0RXR2ppUGVINXNFZ3pVX0ZEVFZSSGtvRndHRHN1SHFwVVF5OWZDNlBnMEN3S0pSeUtzUHhFNXdQLVJrX0hlWQ?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmhvUjJfVXFzRlVUam41U3RKX2dxbGUtcEpfcm5pWURBN25ULVNuQnJsb29kdjU5QU1iTlEwTWVRbHB1a1psTU9pczBkNFJWeUhJcnRvVVBFaWlmVW5nNUxDSkZhT3dRM2hMM1NOV3c4cm5FZ0RXR2ppUGVINXNFZ3pVX0ZEVFZSSGtvRndHRHN1SHFwVVF5OWZDNlBnMEN3S0pSeUtzUHhFNXdQLVJrX0hlWQ?oc=5</guid>
             <pubDate>Wed, 23 Dec 2026 01:52:15 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Clint Eastwood has died, aged 96, New York Times reports  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 据《纽约时报》报道，克林特·伊斯特伍德去世，享年 96 岁 路透社]]></description>
         </item>
         <item>
             <title><![CDATA[今日开盘：两市双双低开 沪指跌幅0.29% - 财新]]></title>
@@ -135,53 +415,46 @@
             <description><![CDATA[[财新网] 今日开盘：两市双双低开 沪指跌幅0.29%  财新]]></description>
         </item>
         <item>
-            <title><![CDATA[Ukraine claims first successful FP-7 ballistic missile strike - Reuters]]></title>
+            <title><![CDATA[乌克兰声称首次成功成功实施 FP-7 弹道导弹袭击 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5</guid>
             <pubDate>Wed, 23 Dec 2026 01:07:10 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Ukraine claims first successful FP-7 ballistic missile strike  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 乌克兰声称首次成功进行 FP-7 弹道导弹袭击 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-23/ping-pong-trades-swell-premiums-in-world-s-no-1-warrants-market</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-23/ping-pong-trades-swell-premiums-in-world-s-no-1-warrants-market</guid>
-            <pubDate>Wed, 23 Dec 2026 01:01:16 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] In the Hong Kong warrants market, the biggest of its kind in the world, the premium that investors pay to own heavily traded securities comes with a twist — and a buyer-beware warning.]]></description>
+            <title><![CDATA[联盟称美国职业足球大联盟杯决赛吸引了129.8万观众 - 路透]]></title>
+            <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1FocWhfaVRneXNKcDU5cWw2M1o2UVhIZ25HOUw3SklBZ2tmR1dvT0laYWJQM0RxcjEyazRvVE5sMzlCVXFFSHlnR2lIcnVEd1pmX25YNFNOcFhncFdzZ1lCY3BsTkVpYlRnZDA4OHNlWmFETWFhdXJqblhlZldvN0g2QzlqNmtxOC0yd0RKT3lmV0hqVkduWFdNU1paUktBMmx0OXV3S1c3Nmc1Wmlz?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1FocWhfaVRneXNKcDU5cWw2M1o2UVhIZ25HOUw3SklBZ2tmR1dvT0laYWJQM0RxcjEyazRvVE5sMzlCVXFFSHlnR2lIcnVEd1pmX25YNFNOcFhncFdzZ1lCY3BsTkVpYlRnZDA4OHNlWmFETWFhdXJqblhlZldvN0g2QzlqNmtxOC0yd0RKT3lmV0hqVkduWFdNU1paUktBMmx0OXV3S1c3Nmc1Wmlz?oc=5</guid>
+            <pubDate>Wed, 23 Dec 2026 00:58:04 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 联盟称美国职业足球大联盟杯决赛吸引了 129.8 万名观众 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5</guid>
-            <pubDate>Wed, 23 Dec 2026 00:47:06 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters]]></title>
+            <title><![CDATA[标准普尔 500 指数、纳斯达克指数因芯片出口限制和英伟达降级而收低 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5</guid>
             <pubDate>Wed, 23 Dec 2026 00:22:05 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 标准普尔 500 指数、纳斯达克指数因芯片出口限制而收低，英伟达下调评级 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks</guid>
-            <pubDate>Tue, 22 Dec 2026 23:55:51 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.]]></description>
+            <title><![CDATA[胜科旗下子公司与 Aster Power 签署价值 5.07 亿美元的天然气供应协议 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxPTl9oMXRZTWVvbFd6WWVra1lyUF9XMnJUT2c4NWJyZHJ6UzBQT3p4OXJPUVE2Z2dTSEpuZ1AtdkVPclZqczNuT0l0MURaZk1RRV8xZWtheFVRUWpYd2RDSlFWYkhTeEZVejJUVTFScHZIRDBTd2l1UGx5R1AyRFM1UEZVSG5ESjVUSEFkTEx4d2E3aXFleFNQYmkyeUc2WkR2Rkx0eVR5RXNkMFdTd2M0ekUwWnhXQWM?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitwFBVV95cUxPTl9oMXRZTWVvbFd6WWVra1lyUF9XMnJUT2c4NWJyZHJ6UzBQT3p4OXJPUVE2Z2dTSEpuZ1AtdkVPclZqczNuT0l0MURaZk1RRV8xZWtheFVRUWpYd2RDSlFWYkhTeEZVejJUVTFScHZIRDBTd2l1UGx5R1AyRFM1UEZVSG5ESjVUSEFkTEx4d2E3aXFleFNQYmkyeUc2WkR2Rkx0eVR5RXNkMFdTd2M0ekUwWnhXQWM?oc=5</guid>
+            <pubDate>Tue, 22 Dec 2026 23:51:44 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 胜科子公司与 Aster Power 签署价值 5.07 亿美元的天然气供应协议 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Latest Oil Market News and Analysis for Dec. 23]]></title>
+            <title><![CDATA[12 月 23 日最新石油市场新闻和分析]]></title>
             <link>https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23</link>
             <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23</guid>
             <pubDate>Tue, 22 Dec 2026 23:02:40 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Oil fell as President Donald Trump signaled he had no near-term plan to resume strikes on Iran, reducing the odds of re-escalation.]]></description>
+            <description><![CDATA[[Bloomberg] 由于唐纳德·特朗普总统暗示他近期没有计划恢复对伊朗的打击，从而降低了局势再度升级的可能性，油价下跌。]]></description>
         </item>
         <item>
-            <title><![CDATA[US FDA approves Viatris' fast-acting non-opioid pill for acute pain - Reuters]]></title>
+            <title><![CDATA[美国 FDA 批准 Viatris 速效非阿片类药物治疗急性疼痛 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 22:57:00 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] US FDA approves Viatris' fast-acting non-opioid pill for acute pain  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 美国 FDA 批准 Viatris 的速效非阿片类药物治疗急性疼痛 路透]]></description>
         </item>
         <item>
             <title><![CDATA[财经早知道｜国家发改委：鼓励民营企业参与国家重大项目建设 - 财新]]></title>
@@ -191,214 +464,193 @@
             <description><![CDATA[[财新网] 财经早知道｜国家发改委：鼓励民营企业参与国家重大项目建设  财新]]></description>
         </item>
         <item>
-            <title><![CDATA[FAA to convene meeting to cut flights at San Diego airport, citing congestion - Reuters]]></title>
+            <title><![CDATA[美国联邦航空局以拥挤为由召开会议削减圣地亚哥机场航班 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxNWm1WdGw1bF9CTnE0YXJKaXVKVFNVbmJyVzFYUElkNmxMajlvYW9wRXZfT3dhSEVtWkZGMTJQdkJpc2hXYnhwSnh3QUNOMG9mbEtCaVFDekF0MGZXbjA5RC1NM0hTODBmeDdrRHBkZ0Rta1pVY042b0cwYzBWRGFEaHh4cTVkN3lqWHdRWnZSeEpYZi1iS09IZUFiTXFxUldyWDNFMkxtQjZ5aDY5YzdtVXFGN2FFOVIzRWYySXZHd0tiTGVPS2hacXhB?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiygFBVV95cUxNWm1WdGw1bF9CTnE0YXJKaXVKVFNVbmJyVzFYUElkNmxMajlvYW9wRXZfT3dhSEVtWkZGMTJQdkJpc2hXYnhwSnh3QUNOMG9mbEtCaVFDekF0MGZXbjA5RC1NM0hTODBmeDdrRHBkZ0Rta1pVY042b0cwYzBWRGFEaHh4cTVkN3lqWHdRWnZSeEpYZi1iS09IZUFiTXFxUldyWDNFMkxtQjZ5aDY5YzdtVXFGN2FFOVIzRWYySXZHd0tiTGVPS2hacXhB?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 22:23:04 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] FAA to convene meeting to cut flights at San Diego airport, citing congestion  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 美国联邦航空局将召开会议，以拥挤为由削减圣地亚哥机场的航班 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap]]></title>
+            <title><![CDATA[通胀报告公布后美国股指期货保持上涨：市场总结]]></title>
             <link>https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates</link>
             <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates</guid>
             <pubDate>Tue, 22 Dec 2026 22:05:38 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill. Oil declined.]]></description>
+            <description><![CDATA[[Bloomberg] 数据显示美国11月消费者支出回升且潜在通胀指标降温后，美国股指期货周三保持涨势，这几乎没有改变美联储继续加息的理由。]]></description>
         </item>
         <item>
-            <title><![CDATA[What China Is Doing to Save Its Stock Market]]></title>
-            <link>https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video</guid>
-            <pubDate>Tue, 22 Dec 2026 22:00:59 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Beijing is stepping up efforts to support its stock market, a crucial source of funding for its AI ambitions. Can its “National Team” restore investor confidence? (Source: Bloomberg)]]></description>
+            <title><![CDATA[安德鲁·加菲尔德表示，电影《人工》几乎没有工作室 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDRxTmVXbFFZVE1xdHZQQ2dkRnJuVk9tZnNaenBwN2hvaThMdk8zLVFKb19xd25lTHR0aXE1aG1la1N6UTFFVjIwMnFQWC1XSFB3NHF4cHd5NTdlajRJMzNoYldCb3loODUwSDNLNDlOdUJDR1hocEhjQjVQTkk3SVpqTFlVMWVhcXJWaXJtZG1Bc2hTdUJ4LXRjeVhaaExnTXRVSGpaRU9JV2UtSk95NzRQOFRSNU1rYUNkN2d6a1p5UTg?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDRxTmVXbFFZVE1xdHZQQ2dkRnJuVk9tZnNaenBwN2hvaThMdk8zLVFKb19xd25lTHR0aXE1aG1la1N6UTFFVjIwMnFQWC1XSFB3NHF4cHd5NTdlajRJMzNoYldCb3loODUwSDNLNDlOdUJDR1hocEhjQjVQTkk3SVpqTFlVMWVhcXJWaXJtZG1Bc2hTdUJ4LXRjeVhaaExnTXRVSGpaRU9JV2UtSk95NzRQOFRSNU1rYUNkN2d6a1p5UTg?oc=5</guid>
+            <pubDate>Tue, 22 Dec 2026 21:17:06 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 安德鲁·加菲尔德 (Andrew Garfield) 表示，电影《人造人》(Artificial) 几乎没有自己的工作室 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-22/korea-to-unveil-financial-institutions-for-relocation-from-seoul</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-22/korea-to-unveil-financial-institutions-for-relocation-from-seoul</guid>
-            <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] The Bank of Korea’s union will hold a head-shaving demonstration to protest the government’s plans to move the central bank away from Seoul as part of a broader relocation campaign meant to ease congestion in the capital.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Oil prices up more than 3% on escalating Middle East attacks - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 20:54:20 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Oil prices up more than 3% on escalating Middle East attacks  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Spain's top court orders Santander to pay Orcel $44 million for breaching contract - Reuters]]></title>
+            <title><![CDATA[西班牙最高法院命令桑坦德银行向 Orcel 支付 4400 万美元违约金 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxPOC1BclBrM3JLSmktanp5ZWtJVFRzU3l1b05VNnVxZnJKaWlwOGR0ZW56VTZ1UkE0a2tEX183cDJNbThDQjVHdVN6X3pKdDIyM1dpY0NHdVB4Q29Balczd3c2YmFNZHM1ZGFaMllGci1rcnMxTXdtRkJkVFRyVnhBcnBGVWR2OUZUUk5TZ2t3WUtmZWJwY0ZUelJGeDRnTTFGN2lRVUd1YThFX0QwcVVfS2dWS09kbmlvOXNCakl1aFJPVGFY?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixAFBVV95cUxPOC1BclBrM3JLSmktanp5ZWtJVFRzU3l1b05VNnVxZnJKaWlwOGR0ZW56VTZ1UkE0a2tEX183cDJNbThDQjVHdVN6X3pKdDIyM1dpY0NHdVB4Q29Balczd3c2YmFNZHM1ZGFaMllGci1rcnMxTXdtRkJkVFRyVnhBcnBGVWR2OUZUUk5TZ2t3WUtmZWJwY0ZUelJGeDRnTTFGN2lRVUd1YThFX0QwcVVfS2dWS09kbmlvOXNCakl1aFJPVGFY?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 20:09:29 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Spain's top court orders Santander to pay Orcel $44 million for breaching contract  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 西班牙最高法院命令桑坦德银行因违反合同而向 Orcel 支付 4400 万美元 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[OpenAI mandates safety cases for inference research after Hugging Face incident - Reuters]]></title>
+            <title><![CDATA[拥抱脸事件后 OpenAI 强制要求推理研究安全案例 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHhHUUhIMExDN0dKOWFFZ0RmZ3dMMGVwbnhZT2k3VXVuczBCZ3BBRE1zUDA3b0sxR2pKVGVfbTRjZmhqZVhNZ2V3RmUtNUlOMktPN1BnbFZIaUtLVGt0MzZWUVl6eU0tQUsyQ3E2MnBhOVpoajJTa3FxalZNVjEyeDlpaFlYQW4zZmVZNEU3Qzk5MV91eWFQTnVRZkRiVXBnQ2w0dDk0MzFmU28zY25GTXp6UkNMRUV1ZzBqUg?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHhHUUhIMExDN0dKOWFFZ0RmZ3dMMGVwbnhZT2k3VXVuczBCZ3BBRE1zUDA3b0sxR2pKVGVfbTRjZmhqZVhNZ2V3RmUtNUlOMktPN1BnbFZIaUtLVGt0MzZWUVl6eU0tQUsyQ3E2MnBhOVpoajJTa3FxalZNVjEyeDlpaFlYQW4zZmVZNEU3Qzk5MV91eWFQTnVRZkRiVXBnQ2w0dDk0MzFmU28zY25GTXp6UkNMRUV1ZzBqUg?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 20:07:51 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] OpenAI mandates safety cases for inference research after Hugging Face incident  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 拥抱脸部事件后 OpenAI 强制要求推理研究采用安全案例 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - Reuters]]></title>
+            <title><![CDATA[美国疾病预防控制中心制定计划恢复麻疹消除状态 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWgxLV90dzFHSnJJN25MdF9MZmtRaGZhYVdqOFM2aW5XRklmTURlTTU2eWpEenc4c2c1NHM1OXdENW1Fazd5TEpQSF9QYUYzVDlOcFlPV2xLakJQR2JWR0h2cE9sTFhnNkhBTTlQdjI4eTJISmtJRGtuXzBtVnd2dDZRVzBuS2x4YnNlX2w4cFhVTGdxQzhMSEhfdEdjWExQMHNmOWFmTTVJVkpobFlyNUlzTDR0QndXeHVuTnYzNmg1eW1a?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWgxLV90dzFHSnJJN25MdF9MZmtRaGZhYVdqOFM2aW5XRklmTURlTTU2eWpEenc4c2c1NHM1OXdENW1Fazd5TEpQSF9QYUYzVDlOcFlPV2xLakJQR2JWR0h2cE9sTFhnNkhBTTlQdjI4eTJISmtJRGtuXzBtVnd2dDZRVzBuS2x4YnNlX2w4cFhVTGdxQzhMSEhfdEdjWExQMHNmOWFmTTVJVkpobFlyNUlzTDR0QndXeHVuTnYzNmg1eW1a?oc=5</guid>
+            <pubDate>Tue, 22 Dec 2026 19:43:38 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 美国疾病预防控制中心制定了恢复麻疹消除状态的计划 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[首席执行官黄说，英伟达组建临时团队以在危机中保持公司运营 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 19:35:37 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Nvidia forms interim team to keep firm running in a crisis, CEO Huang says  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 首席执行官黄说，英伟达组建临时团队以在危机中保持公司运营 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says - Reuters]]></title>
+            <title><![CDATA[独家：最高法院官员表示，各国必须“立即”采取行动，保护国际刑事法院免受美国制裁 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 19:31:53 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 独家：最高法院官员表示，各国必须“立即”采取行动，保护国际刑事法院免受美国制裁]]></description>
         </item>
         <item>
-            <title><![CDATA[In Russia's frozen far east, it's business as usual for couriers and locals - Reuters]]></title>
+            <title><![CDATA[在俄罗斯寒冷的远东地区，快递员和当地人一切如常 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTZqQWEzTjBHOEV5b3YxOU9RNVNlZ25nVnRTUE9odXFlY2xEVUs3VDBxd0F0blhpYWVGeVNnM0FjNFl0Z01Db1hCcjFoUzFxazJ5VWJESGxuSXVwZkQxTzVaWkRZRzF4NzBaeHFEd2hfMG9XMzRYQW44TFZjZlh2Z0kyWXhkOEF6Yk5SMnpVVEJNLTlpVW5POU5qU3BpV0dTanQtUWdmM1dKV19vMmV6Y3JjeFFkQQ?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTZqQWEzTjBHOEV5b3YxOU9RNVNlZ25nVnRTUE9odXFlY2xEVUs3VDBxd0F0blhpYWVGeVNnM0FjNFl0Z01Db1hCcjFoUzFxazJ5VWJESGxuSXVwZkQxTzVaWkRZRzF4NzBaeHFEd2hfMG9XMzRYQW44TFZjZlh2Z0kyWXhkOEF6Yk5SMnpVVEJNLTlpVW5POU5qU3BpV0dTanQtUWdmM1dKV19vMmV6Y3JjeFFkQQ?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 18:52:58 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] In Russia's frozen far east, it's business as usual for couriers and locals  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 在俄罗斯寒冷的远东地区，快递员和当地人一切如常 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[European shares extend winning streak to four sessions as autos offset tech drag - Reuters]]></title>
+            <title><![CDATA[由于汽车抵消了科技股的拖累，欧洲股市连续四个交易日上涨 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZktXeHZCSEpyT05XOFRRWjNJZm12OEktLTNOcFVXaVZMNmZWYzJHYVA3b3gwdzFtTEFDZ21WTFJuWHE3YjZZWTlWWWN5REVhR01famNYbWpENExUbVJCd3dXVnJOb0FTOFE4LWRrU0h1NF9GaFVTSFdTQk9vOXV6Z1dEUEYwYXNzQ21lWDFhQjg2RzRQb2ZEa1B2aTZOUzhQdmpucjc2eEFCQzlPNVZKa2dsRUw0aVhONEI4?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZktXeHZCSEpyT05XOFRRWjNJZm12OEktLTNOcFVXaVZMNmZWYzJHYVA3b3gwdzFtTEFDZ21WTFJuWHE3YjZZWTlWWWN5REVhR01famNYbWpENExUbVJCd3dXVnJOb0FTOFE4LWRrU0h1NF9GaFVTSFdTQk9vOXV6Z1dEUEYwYXNzQ21lWDFhQjg2RzRQb2ZEa1B2aTZOUzhQdmpucjc2eEFCQzlPNVZKa2dsRUw0aVhONEI4?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 17:56:58 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] European shares extend winning streak to four sessions as autos offset tech drag  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 由于汽车抵消了科技股的拖累，欧洲股市连续四个交易日上涨 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Shell to sell Silicon Ranch stake to Apollo Global for $1.46 billion - Reuters]]></title>
+            <title><![CDATA[壳牌将以 14.6 亿美元的价格将 Silicon Ranch 股份出售给 Apollo Global - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxOak5XODJ4NUxja2lfSEswYmJyWFQxcnN1eUU2WGJEcTFLX2l1SzRSa0ZNbmlpUXpXY0Z5SnpzS19aLVl6NGFaNFdRcHJiM3g4UElQOTZfcjJlR0x2SDk0dncyOVJFMnhJM0RFOFNLeTBVZVdPd2ZPVlpRdGZkQnJSZHM1aEZPQmhNd1gzUGE0b1pBZkdDN2NrYTg5Y09Qb211ZWZGRjRabmh3NW0w?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxOak5XODJ4NUxja2lfSEswYmJyWFQxcnN1eUU2WGJEcTFLX2l1SzRSa0ZNbmlpUXpXY0Z5SnpzS19aLVl6NGFaNFdRcHJiM3g4UElQOTZfcjJlR0x2SDk0dncyOVJFMnhJM0RFOFNLeTBVZVdPd2ZPVlpRdGZkQnJSZHM1aEZPQmhNd1gzUGE0b1pBZkdDN2NrYTg5Y09Qb211ZWZGRjRabmh3NW0w?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 17:10:00 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Shell to sell Silicon Ranch stake to Apollo Global for $1.46 billion  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 壳牌将以 14.6 亿美元的价格将 Silicon Ranch 股份出售给 Apollo Global 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Chinese satellite weapon test marks ‘Sputnik moment’ in new space race - Reuters]]></title>
+            <title><![CDATA[中国卫星武器试验标志着新太空竞赛中的“人造卫星时刻” - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDNoelI0NWNLcGx4RUpDTmoybWhnbnBDZTZhdHZLRkcxSXFzcHIwdm1fMmQyajc2QVhCZkJXbHNXWXJIZ0U0QkVwcEljcVRCSklRTHMtZ0JyYmxVUVRweGhzNUtmSy1FNWlUdC1LNzhHay1VQXFSLU1EekdtbjVkbl9VVE84bktINEkxbUtmeWt3bjFTcVkyZy1ua3lNUUI3bXBRQ01iSkhDSGhWMmFZQW0taE9YLVVhWVctWTVPaXZwYU0xMlY0?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDNoelI0NWNLcGx4RUpDTmoybWhnbnBDZTZhdHZLRkcxSXFzcHIwdm1fMmQyajc2QVhCZkJXbHNXWXJIZ0U0QkVwcEljcVRCSklRTHMtZ0JyYmxVUVRweGhzNUtmSy1FNWlUdC1LNzhHay1VQXFSLU1EekdtbjVkbl9VVE84bktINEkxbUtmeWt3bjFTcVkyZy1ua3lNUUI3bXBRQ01iSkhDSGhWMmFZQW0taE9YLVVhWVctWTVPaXZwYU0xMlY0?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 16:54:56 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Chinese satellite weapon test marks ‘Sputnik moment’ in new space race  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 中国卫星武器试验标志着新太空竞赛中的“人造卫星时刻” 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Market Volatility Crashes U.S. Consumer Confidence Recovery]]></title>
+            <title><![CDATA[市场波动破坏了美国消费者信心的复苏]]></title>
             <link>https://www.wsj.com/economy/central-banking/u-s-consumer-confidence-reverses-from-november-recovery-c83d2dff?mod=rss_socialeconomyfeed</link>
             <guid isPermaLink="false">https://www.wsj.com/economy/central-banking/u-s-consumer-confidence-reverses-from-november-recovery-c83d2dff?mod=rss_socialeconomyfeed</guid>
             <pubDate>Tue, 22 Dec 2026 16:29:00 GMT</pubDate>
-            <description><![CDATA[[WSJ] The Conference Board said said its consumer confidence index dropped to 92.2 this month from a downwardly revised 102.4 in November.]]></description>
+            <description><![CDATA[[WSJ] 世界大型企业联合会表示，本月消费者信心指数从 11 月份下调的 102.4 降至 92.2。]]></description>
         </item>
         <item>
-            <title><![CDATA[Santander reduces proposed job cuts at tech unit to 1,730, union says - Reuters]]></title>
+            <title><![CDATA[工会表示，桑坦德银行将科技部门的裁员计划减少至 1,730 人 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXJNWEVoaGYya18zLVZuZ2xOWnprdXREcVVZZzFveC1TYnBDQVNvQnp5Q1JxU0hoQzJtMkRUM2ZycjVOc2RRc3dOTjE1UFFvaGhyZGotNEF0V2tJSG45S2UzUFQzUHNDaWYyeEFLTGlqSk5YWHg0TVhPUllSMWlvd0hpZUZ3RWNYRFVvZ3lmbmFwSFVFaHFSRlBzSkk3dlJwY3NjRTdoQ1M2SF9kcWRqelNrNk9BSnhHS2JKRA?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXJNWEVoaGYya18zLVZuZ2xOWnprdXREcVVZZzFveC1TYnBDQVNvQnp5Q1JxU0hoQzJtMkRUM2ZycjVOc2RRc3dOTjE1UFFvaGhyZGotNEF0V2tJSG45S2UzUFQzUHNDaWYyeEFLTGlqSk5YWHg0TVhPUllSMWlvd0hpZUZ3RWNYRFVvZ3lmbmFwSFVFaHFSRlBzSkk3dlJwY3NjRTdoQ1M2SF9kcWRqelNrNk9BSnhHS2JKRA?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 16:14:27 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Santander reduces proposed job cuts at tech unit to 1,730, union says  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 工会称桑坦德银行将科技部门的裁员计划削减至 1,730 人 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call - Reuters]]></title>
+            <title><![CDATA[泽连斯基与特朗普通话后乌克兰期待交付新的防空弹药 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 15:38:17 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 泽连斯基与特朗普通话后乌克兰期待交付新的防空弹药 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Eni poised to make final investment decision on Nigerian oilfield in first quarter, sources say - Reuters]]></title>
+            <title><![CDATA[消息人士称，埃尼准备在第一季度对尼日利亚油田做出最终投资决定 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWY0c0dtejY3a29DNklTUXF3YlB4dVF1M0xkSXhQVFpINDZqLWdTbmpDdTJyT0VMN3Qtc1BVT01OUGVrOEhrUG9fM0xIMFRzcjQ1RHRDZ0d5a1JzaGRkbjFXT1Ffdm9Ra25aTk1EUDg3QzJZVUdvYXN3TkpyakVsUm0yZ1drcDBPenVoczN1LXF4OXRReGtVMTFQeno4NVA4ZmJKbFRoYXQxWndlSzFvVDFISHRGSlMzMTlpemV3UmF0Mmc?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWY0c0dtejY3a29DNklTUXF3YlB4dVF1M0xkSXhQVFpINDZqLWdTbmpDdTJyT0VMN3Qtc1BVT01OUGVrOEhrUG9fM0xIMFRzcjQ1RHRDZ0d5a1JzaGRkbjFXT1Ffdm9Ra25aTk1EUDg3QzJZVUdvYXN3TkpyakVsUm0yZ1drcDBPenVoczN1LXF4OXRReGtVMTFQeno4NVA4ZmJKbFRoYXQxWndlSzFvVDFISHRGSlMzMTlpemV3UmF0Mmc?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 15:35:44 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Eni poised to make final investment decision on Nigerian oilfield in first quarter, sources say  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 消息人士称，埃尼准备在第一季度对尼日利亚油田做出最终投资决定 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Christmas tree indicator points to cautious consumer spending]]></title>
+            <title><![CDATA[圣诞树指标表明消费者支出谨慎]]></title>
             <link>https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html</link>
             <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html</guid>
             <pubDate>Tue, 22 Dec 2026 15:27:35 GMT</pubDate>
-            <description><![CDATA[[CNBC] A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.]]></description>
+            <description><![CDATA[[CNBC] 后期的大量树木购买帮助挽救了缓慢的开局，但随着年末的结束，谨慎购物的迹象正在显现。]]></description>
         </item>
         <item>
-            <title><![CDATA[What Americans need to know about today’s brutal housing market]]></title>
+            <title><![CDATA[关于当今残酷的房地产市场，美国人需要了解什么]]></title>
             <link>https://www.wsj.com/economy/housing/what-to-know-about-a-brutal-housing-market-026141db?mod=rss_socialeconomyfeed</link>
             <guid isPermaLink="false">https://www.wsj.com/economy/housing/what-to-know-about-a-brutal-housing-market-026141db?mod=rss_socialeconomyfeed</guid>
             <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[[WSJ] Share your questions in the comments and we’ll answer some of them.]]></description>
+            <description><![CDATA[[WSJ] 在评论中分享您的问题，我们将回答其中一些问题。]]></description>
         </item>
         <item>
-            <title><![CDATA[Bombardier cuts 2026 jet delivery, revenue forecasts after labor disruptions - Reuters]]></title>
+            <title><![CDATA[庞巴迪因劳动力中断而下调 2026 年飞机交付量和收入预测 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRWxCWllPZll5Rl9JcTRLSTI0VUo2U1Y1THVuRVFHY1czbE43c2FHUmd4OEg0MjRkTzBPdGZncms4bVRGb3VlNFg0bXVnbkhTUG9BUnp1OGdiYTJ6ZUJ6SnVtM2k5dVNTeVZtYnpQcGw3Vnk4My1JNFpFdTNEa3NFLXNKQ3BEX25aaWpnMzJDT3dOTDFFZXZpVXEyUThBbGJLYTlPODQ5NXRRSzYzUk1LdDN1UDlTaV9YQnI3YllLa2NDUlB2bHhuenVyeFpPN0NaMTFiUg?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRWxCWllPZll5Rl9JcTRLSTI0VUo2U1Y1THVuRVFHY1czbE43c2FHUmd4OEg0MjRkTzBPdGZncms4bVRGb3VlNFg0bXVnbkhTUG9BUnp1OGdiYTJ6ZUJ6SnVtM2k5dVNTeVZtYnpQcGw3Vnk4My1JNFpFdTNEa3NFLXNKQ3BEX25aaWpnMzJDT3dOTDFFZXZpVXEyUThBbGJLYTlPODQ5NXRRSzYzUk1LdDN1UDlTaV9YQnI3YllLa2NDUlB2bHhuenVyeFpPN0NaMTFiUg?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 14:57:56 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Bombardier cuts 2026 jet delivery, revenue forecasts after labor disruptions  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 庞巴迪因劳动力中断而下调 2026 年飞机交付量和收入预测 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Italy backtracks on initiative to empower women on bank accounts - Reuters]]></title>
+            <title><![CDATA[意大利放弃了赋予女性银行账户权力的倡议 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxQa3duY1lYSXM5OUN1MjRSanN4d3BtWlJGbGZ3WGNpc2FoNG5wM0NvS3JPd0lqckp6b0ljMC1pbFB3QlVoWFVhdGZBbWdXSEUxLWxNb1JJYXBxVWYxcl9RT1I4YlRKcHRxMEh2STQtRFdLSkhPckhvREh4T0RnSzNQel9UbUJLdXNiQTdhRmQ5UkJuS2Z6RWUyNHhDa1p3aW85NThsWXZORGoxa0JL?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxQa3duY1lYSXM5OUN1MjRSanN4d3BtWlJGbGZ3WGNpc2FoNG5wM0NvS3JPd0lqckp6b0ljMC1pbFB3QlVoWFVhdGZBbWdXSEUxLWxNb1JJYXBxVWYxcl9RT1I4YlRKcHRxMEh2STQtRFdLSkhPckhvREh4T0RnSzNQel9UbUJLdXNiQTdhRmQ5UkJuS2Z6RWUyNHhDa1p3aW85NThsWXZORGoxa0JL?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 14:47:55 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Italy backtracks on initiative to empower women on bank accounts  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 意大利放弃了赋予女性银行账户权力的倡议 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Supertanker rates likely to stay elevated after soaring in 2026 - Reuters]]></title>
+            <title><![CDATA[超级油轮运价在2026年飙升后可能会保持在高位 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1ZOWTFKMVVUcWpmRTNMWmx1ZTZjTXFrZjc0VlJfVTBTd3hVZWRERmZMYnpqQkdweHdodmV1VjBTNnl6YTZzZE9CaElMMDAyZjJEM1hGWmVWdTdDQ1Vndi02MnhxU3Q4NVoyUGM4bW5ob3dpNVBXckxKMERIUXZiRUNVVlYwXzQzQW9YUGNtNXBCQ25kZVJwX0Y4N04zN3daV2dvNlJnbVhHVW5ueWc?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1ZOWTFKMVVUcWpmRTNMWmx1ZTZjTXFrZjc0VlJfVTBTd3hVZWRERmZMYnpqQkdweHdodmV1VjBTNnl6YTZzZE9CaElMMDAyZjJEM1hGWmVWdTdDQ1Vndi02MnhxU3Q4NVoyUGM4bW5ob3dpNVBXckxKMERIUXZiRUNVVlYwXzQzQW9YUGNtNXBCQ25kZVJwX0Y4N04zN3daV2dvNlJnbVhHVW5ueWc?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 14:45:46 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Supertanker rates likely to stay elevated after soaring in 2026  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 超级油轮运价在 2026 年飙升后可能会保持在高位 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Zelenskiy names new ambassadors in major diplomatic reshuffle - Reuters]]></title>
+            <title><![CDATA[泽伦斯基任命新大使进行重大外交调整 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUs5UlFnZkVnZjVLSTNGSjJBbzFSNzdZTXlsRFo0N0EybExtRHAxcDBWV3FWQm9ZdTR0ZngtYldIUmY3V016SXlEUE1mSFRXaUhndkpzdWZtai16bVVSQ1p0TUJCeWdfeGNCTTJSaldrVnpaWWNrWHktNEp5ZUNRVE5XcEZxUjM2SWRGYXpUM3NDMHJLV05xbTFfQXV6TTY1QjlaSHlialA4NnVyd3F5MTFSNXc1SHdCeDVVcE9R?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUs5UlFnZkVnZjVLSTNGSjJBbzFSNzdZTXlsRFo0N0EybExtRHAxcDBWV3FWQm9ZdTR0ZngtYldIUmY3V016SXlEUE1mSFRXaUhndkpzdWZtai16bVVSQ1p0TUJCeWdfeGNCTTJSaldrVnpaWWNrWHktNEp5ZUNRVE5XcEZxUjM2SWRGYXpUM3NDMHJLV05xbTFfQXV6TTY1QjlaSHlialA4NnVyd3F5MTFSNXc1SHdCeDVVcE9R?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 14:42:27 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Zelenskiy names new ambassadors in major diplomatic reshuffle  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 泽连斯基在重大外交改组中任命新大使 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[US car buyers paid record prices in December, JD Power says - Reuters]]></title>
+            <title><![CDATA[JD Power 称美国汽车买家 12 月支付了创纪录的价格 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOLThJNU4teDR1T0ZUMjdaQUlmMlUyZ1Q5VjlmdXFEd2NqQzZVZURKbjVZbHlpUmJVNUdnRml0b2lPbUZadTUtN0Y5RUNXdmhGR015V2x4MTlteUFLT0xFeFMtUWZWV2F6V0xCVGI5WS1ZOFNWT0prRTYwbkIwSVo3QjZLMHZiNDQ4ZGI3WEtvVURuZ1Rsb0d5MENpcVlaNi1jaXlJcTVSYzBvYUREbVhVX2hjVVhnbDRHZ1lfZGhR?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxOLThJNU4teDR1T0ZUMjdaQUlmMlUyZ1Q5VjlmdXFEd2NqQzZVZURKbjVZbHlpUmJVNUdnRml0b2lPbUZadTUtN0Y5RUNXdmhGR015V2x4MTlteUFLT0xFeFMtUWZWV2F6V0xCVGI5WS1ZOFNWT0prRTYwbkIwSVo3QjZLMHZiNDQ4ZGI3WEtvVURuZ1Rsb0d5MENpcVlaNi1jaXlJcTVSYzBvYUREbVhVX2hjVVhnbDRHZ1lfZGhR?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 14:05:23 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] US car buyers paid record prices in December, JD Power says  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] JD Power 称，美国汽车买家 12 月支付了创纪录的价格 - 路透中文网]]></description>
         </item>
         <item>
-            <title><![CDATA[Canada Factory Sales Seen Up in November]]></title>
-            <link>https://www.wsj.com/economy/canada-factory-sales-seen-up-in-november-31b1a936?mod=rss_socialeconomyfeed</link>
-            <guid isPermaLink="false">https://www.wsj.com/economy/canada-factory-sales-seen-up-in-november-31b1a936?mod=rss_socialeconomyfeed</guid>
-            <pubDate>Tue, 22 Dec 2026 13:58:00 GMT</pubDate>
-            <description><![CDATA[[WSJ] Manufacturing shipments increased an estimated 0.3% in November from a month prior, Statistics Canada said.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[From underground stores to generators, Polish retailers gain ground in wartime Ukraine - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHVySDhHdTdmaWp1dWtmcTRVYUEtcnZOdmFfRUt1Qm9rOFpwSXd5RnJDdnpTRnJhSXltVjk2bWFpajFnQUs1enpMOGVLb1BJMWVsb01adWxjUXkwa3JDakJwc0JmaEE2cU02bVhzclpyMG5EbmJfSm9zLS1BaXRIWGpHUFV0R0txUFgyQVAxSHZkOEhRcjRfQjBKazJSN1h3dnJSZnVUNkhrRkNIWl8wU3A1Q1hQaTJFNUxGZFQ0S1ZyOTVieVlocHFZY2lZNnkz?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHVySDhHdTdmaWp1dWtmcTRVYUEtcnZOdmFfRUt1Qm9rOFpwSXd5RnJDdnpTRnJhSXltVjk2bWFpajFnQUs1enpMOGVLb1BJMWVsb01adWxjUXkwa3JDakJwc0JmaEE2cU02bVhzclpyMG5EbmJfSm9zLS1BaXRIWGpHUFV0R0txUFgyQVAxSHZkOEhRcjRfQjBKazJSN1h3dnJSZnVUNkhrRkNIWl8wU3A1Q1hQaTJFNUxGZFQ0S1ZyOTVieVlocHFZY2lZNnkz?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 13:35:31 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] From underground stores to generators, Polish retailers gain ground in wartime Ukraine  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters]]></title>
+            <title><![CDATA[2027年通胀、人工智能和债务将考验央行行长的勇气 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 13:16:23 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Inflation, AI and debt will test central bankers' mettle in 2027  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 2027 年通胀、人工智能和债务将考验央行行长的勇气 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[India Drops Rule Making Global Funds Reveal Ultimate Owners]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-22/india-eases-disclosure-rules-for-foreign-portfolio-investors</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-22/india-eases-disclosure-rules-for-foreign-portfolio-investors</guid>
-            <pubDate>Tue, 22 Dec 2026 12:57:40 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] India’s markets regulator on Tuesday approved the removal of some additional disclosure requirements for foreign portfolio investors, as it steps up efforts to attract overseas flows.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[UK's Persia International Bank seeks court administration order, BoE says - Reuters]]></title>
+            <title><![CDATA[英国央行表示，英国波斯国际银行寻求法院管理令 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTlljUWxYQi1XVDdTZTRMeWNScmhoTEFXbmRzTVhnNGp4QW9PNE9KbWhHM0RLdjA3bFA2TnVSRHBXMGo5RndGZHdTUnJrc0xLOUJyUXN2ZEJoNjVMU0t1R2lETDBUVUU0RVdTSWxvZTRqYW1PdG52cGxVQW9IQUs4MXFib0E2QlFheGVsZTZMbmJQT1B2bWk2VUhOMkhxcGxIUExRdXI0dF9SRE9aNkpiX19VQVpjRHJuSWJONFhXZy1Ydw?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTlljUWxYQi1XVDdTZTRMeWNScmhoTEFXbmRzTVhnNGp4QW9PNE9KbWhHM0RLdjA3bFA2TnVSRHBXMGo5RndGZHdTUnJrc0xLOUJyUXN2ZEJoNjVMU0t1R2lETDBUVUU0RVdTSWxvZTRqYW1PdG52cGxVQW9IQUs4MXFib0E2QlFheGVsZTZMbmJQT1B2bWk2VUhOMkhxcGxIUExRdXI0dF9SRE9aNkpiX19VQVpjRHJuSWJONFhXZy1Ydw?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 12:23:44 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] UK's Persia International Bank seeks court administration order, BoE says  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 英国央行表示，英国波斯国际银行寻求法院管理令 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[US holiday spending grew 5% in 2026, Visa spending data show - Reuters]]></title>
+            <title><![CDATA[Visa支出数据显示，2026年美国假期支出增长5% - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2hJckVObjgxY2NhT1pPYkZZNHAzSE9yMG1NeDc1TC00cUFrN0NEWkE2ZjgxV1RJYUJxT1I0Nm5sNzg4WVplRHJaYWdBdllGZ1hRZk9fS2g1bk1qcktQQUV3T1lvWWtFWDdxTVNKVFZzVmdQY3c4cEw2SHJhWVZidXY4bUc1T2tfTTNVRDNZTUJzQmFkN0NBVFJZVGtWZEh3Ymg2VzlxbHQtQzR1a0NqekF3NjFWMXM?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2hJckVObjgxY2NhT1pPYkZZNHAzSE9yMG1NeDc1TC00cUFrN0NEWkE2ZjgxV1RJYUJxT1I0Nm5sNzg4WVplRHJaYWdBdllGZ1hRZk9fS2g1bk1qcktQQUV3T1lvWWtFWDdxTVNKVFZzVmdQY3c4cEw2SHJhWVZidXY4bUc1T2tfTTNVRDNZTUJzQmFkN0NBVFJZVGtWZEh3Ymg2VzlxbHQtQzR1a0NqekF3NjFWMXM?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 12:02:59 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] US holiday spending grew 5% in 2026, Visa spending data show  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] Visa 支出数据显示，2026 年美国假期支出增长 5% 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[欧盟委员会批准捷克为杜科瓦尼核电站扩建提供援助 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbjdBcEJoZkNGa2dDWmVNaVZ2LUYzQjhncUtBSEU1ZlRUeDVlVTZBVjRvWVZ4Rk8wYzVsU040U1BFQUZRVTYxUkNFcGpKSzdMQkRkZHJpTFdfU1lVYllPMFpiQUk3VGNSZUI4X3hkRTBvdXdUUkxCQ1Q2eUthNEtKeUNpVTRrelk2WWMxeWpWYmt0dFFuaktINkFfbVBHdnllX0JEeW0zWmNUeEJtaXpBZzlDR3djOGZ0eFQ0UG9MXzI?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbjdBcEJoZkNGa2dDWmVNaVZ2LUYzQjhncUtBSEU1ZlRUeDVlVTZBVjRvWVZ4Rk8wYzVsU040U1BFQUZRVTYxUkNFcGpKSzdMQkRkZHJpTFdfU1lVYllPMFpiQUk3VGNSZUI4X3hkRTBvdXdUUkxCQ1Q2eUthNEtKeUNpVTRrelk2WWMxeWpWYmt0dFFuaktINkFfbVBHdnllX0JEeW0zWmNUeEJtaXpBZzlDR3djOGZ0eFQ0UG9MXzI?oc=5</guid>
+            <pubDate>Tue, 22 Dec 2026 11:57:43 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 欧盟委员会批准捷克为杜科瓦尼核电站扩建提供援助 路透]]></description>
         </item>
         <item>
             <title><![CDATA[宽基ETF产品举牌8家科创板公司 股价净值下跌同时规模暴增 - 财新]]></title>
@@ -408,13 +660,6 @@
             <description><![CDATA[[财新网] 宽基ETF产品举牌8家科创板公司 股价净值下跌同时规模暴增  财新]]></description>
         </item>
         <item>
-            <title><![CDATA[As measles roars back in richer nations, Romania points to a grim future - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzBYeDl3azJlVzFaaHRXaEpfNDVFUHpWUDZoZzRSZnJKNzQ5UEt2LUtEVUoxUVRVVVFibEZsLWNHTTRJSE1aVTl2LVhWSFJSeW9VWkhHWm1ZTlh4ZG9FWVpYd1Z5ajgtaDR4WmlzMGNwc1Rsd1Q0UWRHeTNwR21zS0xkUXZ1ZGpKZTNMbDZSdGxsdnpOc2tmdHpIRzI0NzJEdzR4VGVrY0twVEpuajdZZW55VkFIR1N6T0NEY2JMRkN4TkVJQ1FHSW5QMXo?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzBYeDl3azJlVzFaaHRXaEpfNDVFUHpWUDZoZzRSZnJKNzQ5UEt2LUtEVUoxUVRVVVFibEZsLWNHTTRJSE1aVTl2LVhWSFJSeW9VWkhHWm1ZTlh4ZG9FWVpYd1Z5ajgtaDR4WmlzMGNwc1Rsd1Q0UWRHeTNwR21zS0xkUXZ1ZGpKZTNMbDZSdGxsdnpOc2tmdHpIRzI0NzJEdzR4VGVrY0twVEpuajdZZW55VkFIR1N6T0NEY2JMRkN4TkVJQ1FHSW5QMXo?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 11:35:55 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] As measles roars back in richer nations, Romania points to a grim future  Reuters]]></description>
-        </item>
-        <item>
             <title><![CDATA[香港券商遭黑客入侵细节曝光 不明人士控制44个交易账户 - 财新]]></title>
             <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wTVNyU2JBZXhQaXlFdU02ZDNXTm56RDBFdnNLQmY5ZUd0YnJkTk5vRTVFTmZaMWtLUWttOEdTandDbFg0eElDWEZJNlB4b2p3OFdCa2pPWC10VHNUOGxYekdn?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wTVNyU2JBZXhQaXlFdU02ZDNXTm56RDBFdnNLQmY5ZUd0YnJkTk5vRTVFTmZaMWtLUWttOEdTandDbFg0eElDWEZJNlB4b2p3OFdCa2pPWC10VHNUOGxYekdn?oc=5</guid>
@@ -422,291 +667,46 @@
             <description><![CDATA[[财新网] 香港券商遭黑客入侵细节曝光 不明人士控制44个交易账户  财新]]></description>
         </item>
         <item>
-            <title><![CDATA[Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto - Reuters]]></title>
+            <title><![CDATA[拉加德获欧洲央行批准加入世界经济论坛并出席达沃斯 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxOY1VSTjBVQWViajBxbkE5dkF0Z1JTT0N2cWdRTVVSazFKTlg1QXJNbTEzbkJ0eDY4MEFCUGRraTdKaWotblNUMVF2VjZURkdTaDdGR0NiUWlKVWxwUVpUaUU4Ukxsdm1pWmpQcEVnbG5JT21Oeng1WGpvMllYQ3ZVOC1DRU9HVFZYd1hjVk5YOG0zbTNtRUEwT2ZCSG03c1VxNnpn?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiowFBVV95cUxOY1VSTjBVQWViajBxbkE5dkF0Z1JTT0N2cWdRTVVSazFKTlg1QXJNbTEzbkJ0eDY4MEFCUGRraTdKaWotblNUMVF2VjZURkdTaDdGR0NiUWlKVWxwUVpUaUU4Ukxsdm1pWmpQcEVnbG5JT21Oeng1WGpvMllYQ3ZVOC1DRU9HVFZYd1hjVk5YOG0zbTNtRUEwT2ZCSG03c1VxNnpn?oc=5</guid>
+            <pubDate>Tue, 22 Dec 2026 11:06:00 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 拉加德获得欧洲央行批准加入世界经济论坛并出席达沃斯 路透]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Stellantis通过向力拓集团出售阿根廷铜矿股份2.28亿美元筹集现金 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkdiaXFUZFhaMzJyakdfLTktVEt6QnFINm1mMWx3SUlRYjl5T0pTTWdKNkpEd3ZKYnhmY2ZDM0c0Z0hmVElwMDREWEtpV2hBVlYxWGNwcFdfQ19lVnZsQUNNTnpYOTQ1VHFZTi1pdjZEcUpvbHo0OTE5RHhwcTE0dUl0WkxvU1BYclR6S29EeDlyU3ZVNEY3cUQyU1VzcWlCaDFyY3UtbTljb0kxOWZ5SDFvV2djYWZ4NTJKekNSUE5Da0JJRVFUYWxJREEzTWZaVklycHBQTmVLR1k?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkdiaXFUZFhaMzJyakdfLTktVEt6QnFINm1mMWx3SUlRYjl5T0pTTWdKNkpEd3ZKYnhmY2ZDM0c0Z0hmVElwMDREWEtpV2hBVlYxWGNwcFdfQ19lVnZsQUNNTnpYOTQ1VHFZTi1pdjZEcUpvbHo0OTE5RHhwcTE0dUl0WkxvU1BYclR6S29EeDlyU3ZVNEY3cUQyU1VzcWlCaDFyY3UtbTljb0kxOWZ5SDFvV2djYWZ4NTJKekNSUE5Da0JJRVFUYWxJREEzTWZaVklycHBQTmVLR1k?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 11:01:46 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] Stellantis 通过向力拓集团出售阿根廷铜矿股份 2.28 亿美元筹集现金 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[An End to Housing as an Economic Engine]]></title>
-            <link>https://www.wsj.com/economy/an-end-to-housing-as-an-economic-engine-34da5feb?mod=rss_socialeconomyfeed</link>
-            <guid isPermaLink="false">https://www.wsj.com/economy/an-end-to-housing-as-an-economic-engine-34da5feb?mod=rss_socialeconomyfeed</guid>
-            <pubDate>Tue, 22 Dec 2026 10:55:00 GMT</pubDate>
-            <description><![CDATA[[WSJ] Plus, resilient trade, markets think inflation will fall, and the price of student walkouts]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Netanyahu move to strike Iran in last days in office failed, Army Radio reports - Reuters]]></title>
+            <title><![CDATA[陆军电台报道，内塔尼亚胡在任期最后几天打击伊朗的行动失败了 - 路透]]></title>
             <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDl5NHFLLVVXOWhSclRDTWVPM1ZJdVJKSjQ3dlE3eG9HUy1HOWs4V1dMa2FQbXFIOGprb0pGeEFlVXhfSW9fT0JDQUJoVXJSdFpoRzFxaW9WZXZKdlRldmdlYjk5M3d2N3hjNV9JYVR4MGlhNjVjVm5JT0pSR1NJUG5pU3p0S01zeWNhNjBvMEdZM2R1S2ZoQnBmaDVPRGYyVmdHSFBhRFo2eHZMYTFRc3VUd1huTG9EcnFLSXJrV2dZWXRRZUJTejE2Qm0?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDl5NHFLLVVXOWhSclRDTWVPM1ZJdVJKSjQ3dlE3eG9HUy1HOWs4V1dMa2FQbXFIOGprb0pGeEFlVXhfSW9fT0JDQUJoVXJSdFpoRzFxaW9WZXZKdlRldmdlYjk5M3d2N3hjNV9JYVR4MGlhNjVjVm5JT0pSR1NJUG5pU3p0S01zeWNhNjBvMEdZM2R1S2ZoQnBmaDVPRGYyVmdHSFBhRFo2eHZMYTFRc3VUd1huTG9EcnFLSXJrV2dZWXRRZUJTejE2Qm0?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 10:09:04 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Netanyahu move to strike Iran in last days in office failed, Army Radio reports  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 陆军广播电台报道，内塔尼亚胡在任期最后几天打击伊朗的行动失败了 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[Sweden's Riksbank eyes rate hike some time into 2027, minutes show - Reuters]]></title>
+            <title><![CDATA[SpaceX 的 Starship 降落在德克萨斯州，完成了轨道火箭的首次完全回收 - 路透中文网]]></title>
+            <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5</link>
+            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5</guid>
+            <pubDate>Tue, 22 Dec 2026 10:05:00 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] SpaceX 的 Starship 降落在德克萨斯州，完成了轨道火箭的首次完全回收 - 路透中文网]]></description>
+        </item>
+        <item>
+            <title><![CDATA[会议纪要显示瑞典央行计划在2027年某个时候加息 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0tmN21fRnFGVlFHZGFZZldnNUlUS2hCX2RGbzgyd2hucGl4NjQ3RHB5LUhUaXEwNjRRUHlKM01uZE5zNkVyV2g2RGRadWZFWEh6dkhrNDEyTDJUNnZBVkUtRzJmd1h0aTUxakpRRGdUWHJNcWl1dmR0LXZIdm5Zb1BHU2pwYjBmWjEyTEtfSDlYb0k5dnB4aVZWaExFTUsxVUhGT0k5Q21VNThuLUotLXE1WWxWYW5N?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0tmN21fRnFGVlFHZGFZZldnNUlUS2hCX2RGbzgyd2hucGl4NjQ3RHB5LUhUaXEwNjRRUHlKM01uZE5zNkVyV2g2RGRadWZFWEh6dkhrNDEyTDJUNnZBVkUtRzJmd1h0aTUxakpRRGdUWHJNcWl1dmR0LXZIdm5Zb1BHU2pwYjBmWjEyTEtfSDlYb0k5dnB4aVZWaExFTUsxVUhGT0k5Q21VNThuLUotLXE1WWxWYW5N?oc=5</guid>
             <pubDate>Tue, 22 Dec 2026 09:12:32 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Sweden's Riksbank eyes rate hike some time into 2027, minutes show  Reuters]]></description>
+            <description><![CDATA[[Reuters Business] 会议记录显示，瑞典央行计划在 2027 年某个时候加息 路透]]></description>
         </item>
         <item>
-            <title><![CDATA[央行征信中心：警惕金融机构对征信系统的过度依赖 - 财新]]></title>
-            <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wV0VYZUVQYkhhYXNRMEFMR2t5VXdKSlpqRk5FemRLT3ZMeExQSWFMbE80bU12S0UtUnA2SHhXUnl5amJsR0VHWHJhN0NpSkxib0hJUkZjR3VRQ0lBRWhFbi1R?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wV0VYZUVQYkhhYXNRMEFMR2t5VXdKSlpqRk5FemRLT3ZMeExQSWFMbE80bU12S0UtUnA2SHhXUnl5amJsR0VHWHJhN0NpSkxib0hJUkZjR3VRQ0lBRWhFbi1R?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 08:17:00 GMT</pubDate>
-            <description><![CDATA[[财新网] 央行征信中心：警惕金融机构对征信系统的过度依赖  财新]]></description>
-        </item>
-        <item>
-            <title><![CDATA[AstraZeneca scraps experimental cancer drug programme; lupus drug succeeds trial - Reuters]]></title>
+            <title><![CDATA[阿斯利康放弃实验性癌症药物计划； 狼疮药物试验成功 - 路透中文网]]></title>
             <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzdVUGpsTUF4VEhXenVsbWNoUk5EcUZHa2pIcnhuekhQQzZCallLYW1MOGVtQ0pTNXJXNFBhZ0N3MWwxckdxYjRYazlkN1RkMVh1RS04VDZRck84QWduaFJwTXk5TkphbVdZYkZPcEgyNWthZ1lzZkpWQWkxT0lVem9hT2hTSEtpb2RhMGlmdEdWSHRLRzhCVmxSMFlyN2UzOWRPamc2R1o4cHFTeDRMbDBqMjhQcl9yU3pMeTM0b24weEsxaVFn?oc=5</link>
             <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzdVUGpsTUF4VEhXenVsbWNoUk5EcUZHa2pIcnhuekhQQzZCallLYW1MOGVtQ0pTNXJXNFBhZ0N3MWwxckdxYjRYazlkN1RkMVh1RS04VDZRck84QWduaFJwTXk5TkphbVdZYkZPcEgyNWthZ1lzZkpWQWkxT0lVem9hT2hTSEtpb2RhMGlmdEdWSHRLRzhCVmxSMFlyN2UzOWRPamc2R1o4cHFTeDRMbDBqMjhQcl9yU3pMeTM0b24weEsxaVFn?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 08:11:51 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] AstraZeneca scraps experimental cancer drug programme; lupus drug succeeds trial  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Drone maker Quantum Systems says fresh funding values it at $11 billion - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxQbUpGUGJVZFNVNTZ1VVhLS0ZwWVFMeXdMTW9HVjRWT2JZRUxLR1JqVkZwVFZnblBsV1NIQVRGazcwR3NlZHRiUlg5cTc3d29uWVZFeXNDeGlRWGlDYlpURGFmR3lhOXQ0dEpwdHNZaWZsNEZPTjloeGdOdkx4dDBTb1F2MzdQZjl6UGxjYTZfOG92a3pIZlFKQmlsVlJSTGVRakRLOGsyZmN0WC1USEQ5R0xSQ1JFY2lhd0RBYzlLWV9BSk03WTIzd19B?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiygFBVV95cUxQbUpGUGJVZFNVNTZ1VVhLS0ZwWVFMeXdMTW9HVjRWT2JZRUxLR1JqVkZwVFZnblBsV1NIQVRGazcwR3NlZHRiUlg5cTc3d29uWVZFeXNDeGlRWGlDYlpURGFmR3lhOXQ0dEpwdHNZaWZsNEZPTjloeGdOdkx4dDBTb1F2MzdQZjl6UGxjYTZfOG92a3pIZlFKQmlsVlJSTGVRakRLOGsyZmN0WC1USEQ5R0xSQ1JFY2lhd0RBYzlLWV9BSk03WTIzd19B?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 07:46:59 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Drone maker Quantum Systems says fresh funding values it at $11 billion  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market]]></title>
-            <link>https://www.bloomberg.com/news/articles/2026-12-22/european-gas-edges-higher-as-traders-weigh-mideast-developments</link>
-            <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-22/european-gas-edges-higher-as-traders-weigh-mideast-developments</guid>
-            <pubDate>Tue, 22 Dec 2026 07:46:53 GMT</pubDate>
-            <description><![CDATA[[Bloomberg] Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[QatarEnergy to supply KOGAS with LNG from 2028 under 3-year deal - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxOOEluYnRMTWhtUmlKM290QjgycjltWEVad2M1bzN4UVVmYVBFM1J5cG5uV1FSSDJLS2IxeUZ3YzFXVmw4a0hsRUFscFRJa0d3MUNNQWVZWTZEVzdJNWF6d0N0WDc2ZnBFTGx6SWFVWm9jWm1hOHBhd0RCUmYtSnllczdqQ1ZWaVRZbmEycHE0QUdPdGs4SE1pQ080dTVkTjhMN0FpNjlUMkJMbjc3?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxOOEluYnRMTWhtUmlKM290QjgycjltWEVad2M1bzN4UVVmYVBFM1J5cG5uV1FSSDJLS2IxeUZ3YzFXVmw4a0hsRUFscFRJa0d3MUNNQWVZWTZEVzdJNWF6d0N0WDc2ZnBFTGx6SWFVWm9jWm1hOHBhd0RCUmYtSnllczdqQ1ZWaVRZbmEycHE0QUdPdGs4SE1pQ080dTVkTjhMN0FpNjlUMkJMbjc3?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 07:36:14 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] QatarEnergy to supply KOGAS with LNG from 2028 under 3-year deal  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[AstraZeneca scraps development of experimental cancer drug volrustomig - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3oyNDdLYlRjSzVMM2FDdGExcTJNMXcxNG40WU5ITTJqVFowd203Njh3bjM1SGg0U3NLMUQ4VlBleVdXakZhRG1qUVVzY1J3cm92WTlQSkxhSVhsWU44dFVIYjh0M2E3Vi1GMmxMWTlYVkZoeDRWeGprSVVCbDMzZ3JOYUpUNnY2b3dndm5nNHdyYng3bHJ3dkNsMlBhMkFHX1RzV0tWMjE3cmpFSDlPZTdwblIyNnNHT0otNk9NejVwN2NGOU10X0c5bnAyY25CTzN3Umt3?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3oyNDdLYlRjSzVMM2FDdGExcTJNMXcxNG40WU5ITTJqVFowd203Njh3bjM1SGg0U3NLMUQ4VlBleVdXakZhRG1qUVVzY1J3cm92WTlQSkxhSVhsWU44dFVIYjh0M2E3Vi1GMmxMWTlYVkZoeDRWeGprSVVCbDMzZ3JOYUpUNnY2b3dndm5nNHdyYng3bHJ3dkNsMlBhMkFHX1RzV0tWMjE3cmpFSDlPZTdwblIyNnNHT0otNk9NejVwN2NGOU10X0c5bnAyY25CTzN3Umt3?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 07:19:07 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] AstraZeneca scraps development of experimental cancer drug volrustomig  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño]]></title>
-            <link>https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html</link>
-            <guid isPermaLink="false">https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html</guid>
-            <pubDate>Tue, 22 Dec 2026 05:53:00 GMT</pubDate>
-            <description><![CDATA[[CNBC] Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Vietnam targets 90 days of oil reserves by 2030 under new energy security strategy - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxOdGhmMExMRzNnV0tSMkZzcnZfSFZwckx4M1JfY213XzFTVkNvY3ozTVBtQXZjWC1iSHVqRExzS0tCSUxOdmx5bjdLMTJpWm9EOFVmTnZMZFc4ZW13UktmSnJOaFdoeEY5ZWpidlBUU1plWEtfcXVMVmhvN1BRcHpXOXhPc2lRckotZG44NjM2VjJlQlZ2T25ad2l2anZuNUNkMkNGR3QtT0xiV0pqUGJhLUZlNHlaOTVoaDlTVWVacThvcTQ3RlNGWHhOMA?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiywFBVV95cUxOdGhmMExMRzNnV0tSMkZzcnZfSFZwckx4M1JfY213XzFTVkNvY3ozTVBtQXZjWC1iSHVqRExzS0tCSUxOdmx5bjdLMTJpWm9EOFVmTnZMZFc4ZW13UktmSnJOaFdoeEY5ZWpidlBUU1plWEtfcXVMVmhvN1BRcHpXOXhPc2lRckotZG44NjM2VjJlQlZ2T25ad2l2anZuNUNkMkNGR3QtT0xiV0pqUGJhLUZlNHlaOTVoaDlTVWVacThvcTQ3RlNGWHhOMA?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 04:17:35 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Vietnam targets 90 days of oil reserves by 2030 under new energy security strategy  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[South Korea to cut industrial electricity rates, with bigger cuts away from Seoul - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUxKZ1k1YmhOTmxPSDBtQ2lDV1Vtb0x5WGxBbnhvSUVyazd4MVJFVkxQa0F2amxnTTlURlJxVFJlRENBY0NlQkxsWG1KWWp5YXFtVElwMDNZaWZCOVJEZlYtRnRvd25uclI1T1k0NUdmTl9QZVhiTG1naDJaT0dCdnZrTU5uMmhLejlpR0M5dG9CVTVPcEFwWkZLMnUzMTF0SWRMdjRlRnJsVzRsMWhudjZxdjZXVkxUS1RnT1hacU43QQ?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUxKZ1k1YmhOTmxPSDBtQ2lDV1Vtb0x5WGxBbnhvSUVyazd4MVJFVkxQa0F2amxnTTlURlJxVFJlRENBY0NlQkxsWG1KWWp5YXFtVElwMDNZaWZCOVJEZlYtRnRvd25uclI1T1k0NUdmTl9QZVhiTG1naDJaT0dCdnZrTU5uMmhLejlpR0M5dG9CVTVPcEFwWkZLMnUzMTF0SWRMdjRlRnJsVzRsMWhudjZxdjZXVkxUS1RnT1hacU43QQ?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 04:16:21 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] South Korea to cut industrial electricity rates, with bigger cuts away from Seoul  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[今日开盘：两市双双低开 沪指跌幅0.11% - 财新]]></title>
-            <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlOXRNNENkOElvU0JJUUUzRjhUeHR6TjNNX0k4TE5yY3hHcEdXeUYtMTUwYzV5dGNsQm5nMEtKUFBra1dCazNrVlpSaGVkUE0zNnAyM1kxd3Z5V2duTFJyZEN3?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlOXRNNENkOElvU0JJUUUzRjhUeHR6TjNNX0k4TE5yY3hHcEdXeUYtMTUwYzV5dGNsQm5nMEtKUFBra1dCazNrVlpSaGVkUE0zNnAyM1kxd3Z5V2duTFJyZEN3?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 01:29:00 GMT</pubDate>
-            <description><![CDATA[[财新网] 今日开盘：两市双双低开 沪指跌幅0.11%  财新]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Small businesses are betting against their own losses. Here’s how it could pay off]]></title>
-            <link>https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html</link>
-            <guid isPermaLink="false">https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html</guid>
-            <pubDate>Tue, 22 Dec 2026 01:08:17 GMT</pubDate>
-            <description><![CDATA[[CNBC] Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5</guid>
-            <pubDate>Tue, 22 Dec 2026 00:04:07 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Wall St closes higher for fourth straight day as Alphabet, Meta climb  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Brazil's Mato Grosso do Sul state mobilizes emergency teams following heavy rains - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYkpUQVg1eWhkMVl5RTlxSjVyVUEtVTFldzJnN1dyRkVrWWZjMlZsRi1ackM2QmMwRGVlb3VDdDIzNmpXU212ZVZLMXhiRjdCVDBTbU0zLXg1MVFKdWpsNzAtV3VnRk13YzVrMnBqN2NOTXhaUDRpeFBlOTMwVDd0Sk5pQm5fVXR6Z1FhNU1PQ3Q0XzBhR2VHaVQxTlZDOU9NQWJhR1p1Mkx4ZnVWRGI2aF9oMjNmRWtqM1dCMEdYZTY4WHV2ZVM5bU84TFJjdXNfTy04?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYkpUQVg1eWhkMVl5RTlxSjVyVUEtVTFldzJnN1dyRkVrWWZjMlZsRi1ackM2QmMwRGVlb3VDdDIzNmpXU212ZVZLMXhiRjdCVDBTbU0zLXg1MVFKdWpsNzAtV3VnRk13YzVrMnBqN2NOTXhaUDRpeFBlOTMwVDd0Sk5pQm5fVXR6Z1FhNU1PQ3Q0XzBhR2VHaVQxTlZDOU9NQWJhR1p1Mkx4ZnVWRGI2aF9oMjNmRWtqM1dCMEdYZTY4WHV2ZVM5bU84TFJjdXNfTy04?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 23:56:09 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Brazil's Mato Grosso do Sul state mobilizes emergency teams following heavy rains  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Durant 'heartbroken' after Nike ends lifetime contract with NBA player - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 23:41:00 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Durant 'heartbroken' after Nike ends lifetime contract with NBA player  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[中国籍女子在英参与地下钱庄洗钱获刑四年 - 财新]]></title>
-            <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE02NDBoQ1hBTkp1YU5fcHpGR1ppSC1QRlk2bnFRTTl5d1B2eXlJYVRVQ2VtYnNSbWJ3ZzR6MC13cWtYN2gxV3RFa2xOejh4Smw3TEdmb2U4Sy1WMVBVYkhEMER3?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiYkFVX3lxTE02NDBoQ1hBTkp1YU5fcHpGR1ppSC1QRlk2bnFRTTl5d1B2eXlJYVRVQ2VtYnNSbWJ3ZzR6MC13cWtYN2gxV3RFa2xOejh4Smw3TEdmb2U4Sy1WMVBVYkhEMER3?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 23:08:00 GMT</pubDate>
-            <description><![CDATA[[财新网] 中国籍女子在英参与地下钱庄洗钱获刑四年  财新]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 22:58:03 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 22:56:17 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[财经早知道｜DeepSeek首次向普通用户收费，不包月，按量计费 - 财新]]></title>
-            <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtZ3J4R0RoUHBmeTJhcW0xVzdVdzVsNUowS1ViTjJXQ2l6UmNqYzRvVGxtSVM4MFFkQ0dWTlUzOURyX0xlanE0bzh0TExPYm94NENMMWtSQW1ueE9kUVJpQmlR?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtZ3J4R0RoUHBmeTJhcW0xVzdVdzVsNUowS1ViTjJXQ2l6UmNqYzRvVGxtSVM4MFFkQ0dWTlUzOURyX0xlanE0bzh0TExPYm94NENMMWtSQW1ueE9kUVJpQmlR?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 22:55:00 GMT</pubDate>
-            <description><![CDATA[[财新网] 财经早知道｜DeepSeek首次向普通用户收费，不包月，按量计费  财新]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Commerzbank CEO and three board members agree to step down as UniCredit takes control - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxPN051dDBMTW9QaHk1V1NMYU56cFBjQzN4TzhrLXR5SDBZdlhBVDU4aE1nbll5eHRBWjFuakIwRTZ0TzJQXzJkbEplSW03elo2bmNDN2dtTVFmUHlON1VDbjlDcDRDc2RVcEd1MHd5Ynd4Ukd0cDRNSmhDbmlid1VrRksyNVJMbDZOcDFoOGFWaUQ2eDRqbzcxOG5WVF9WU2NkbEl6NVlDYi1raVdUaUJXWEIzY2VpUWthMXk1NFVnTHlYZzJFOVU4?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixwFBVV95cUxPN051dDBMTW9QaHk1V1NMYU56cFBjQzN4TzhrLXR5SDBZdlhBVDU4aE1nbll5eHRBWjFuakIwRTZ0TzJQXzJkbEplSW03elo2bmNDN2dtTVFmUHlON1VDbjlDcDRDc2RVcEd1MHd5Ynd4Ukd0cDRNSmhDbmlid1VrRksyNVJMbDZOcDFoOGFWaUQ2eDRqbzcxOG5WVF9WU2NkbEl6NVlDYi1raVdUaUJXWEIzY2VpUWthMXk1NFVnTHlYZzJFOVU4?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 22:40:00 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Commerzbank CEO and three board members agree to step down as UniCredit takes control  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 21:50:00 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Musk, SpaceX begin distributing shares to millions of children in US - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 21:30:00 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Musk, SpaceX begin distributing shares to millions of children in US  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[SpaceX launches Starship in bid for first full spacecraft recovery - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 21:17:00 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] SpaceX launches Starship in bid for first full spacecraft recovery  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Capital One to buy Cars.com for about $993 million]]></title>
-            <link>https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html</link>
-            <guid isPermaLink="false">https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html</guid>
-            <pubDate>Mon, 21 Dec 2026 21:05:55 GMT</pubDate>
-            <description><![CDATA[[CNBC] The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Citi confirms sale of frozen Russian shares including Lukoil after US approvals - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWJMODBoTmd3VkJqR2g0SXBPQ2t0c0VoZDBNeUcxT25oRkpheUR4bE44SDBrT2lkalNjdHVxSDkyZ2RhRDlCeHNpV1loTFRMX2kyZy11RWNtVVFRMnV6QlF3SDBZLUNneXpGZFByVzZZa0VNcF9BczhocEFRSFJPNG5lcEY1cU9WbUg2amVpTHRqLUNkd3hiYVVRbExVWnpvSEdXQlNxSTcxWk5YQ1VKRC1YTFBYLTBFUGVWRlA5NEUwUEZEVjdfZQ?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWJMODBoTmd3VkJqR2g0SXBPQ2t0c0VoZDBNeUcxT25oRkpheUR4bE44SDBrT2lkalNjdHVxSDkyZ2RhRDlCeHNpV1loTFRMX2kyZy11RWNtVVFRMnV6QlF3SDBZLUNneXpGZFByVzZZa0VNcF9BczhocEFRSFJPNG5lcEY1cU9WbUg2amVpTHRqLUNkd3hiYVVRbExVWnpvSEdXQlNxSTcxWk5YQ1VKRC1YTFBYLTBFUGVWRlA5NEUwUEZEVjdfZQ?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 21:05:27 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Citi confirms sale of frozen Russian shares including Lukoil after US approvals  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Hong Kong banking regulator forms group to tackle quantum computing risks - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcDVGTjhNdC1oYUtjOExwblQycjNDZkVrRndLaWN2NlRtLThYZy1BY0gwUmJoQmxOY1lRbWZoM3I1Ml9rM3Zlb2xSZ0tOdU91QklaRUZEZmRXaTJYZWtnU2VNWWVCLXowc0t3dzY0ajdHM1lDZV9KWHhfaXI0b01IOUU1eFFkR2o3UmFtNk83QVNvaUpxOFEtdmZMU3lNcktpVGpHR0JmS3JYWXZNQjlFTVNJMjRtOU9JM2IxemdSVWRhNWhWZ28wZQ?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcDVGTjhNdC1oYUtjOExwblQycjNDZkVrRndLaWN2NlRtLThYZy1BY0gwUmJoQmxOY1lRbWZoM3I1Ml9rM3Zlb2xSZ0tOdU91QklaRUZEZmRXaTJYZWtnU2VNWWVCLXowc0t3dzY0ajdHM1lDZV9KWHhfaXI0b01IOUU1eFFkR2o3UmFtNk83QVNvaUpxOFEtdmZMU3lNcktpVGpHR0JmS3JYWXZNQjlFTVNJMjRtOU9JM2IxemdSVWRhNWhWZ28wZQ?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 20:35:47 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Hong Kong banking regulator forms group to tackle quantum computing risks  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 20:35:26 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Oil settles higher as Middle East attacks outweigh concerns about oversupply  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Merry but moderate: US consumers bring wellness mindset to holidays - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxPVW5wVDJrbjViX2xvVEpFU2lQMUUyaE5IOHRFdTNLb0FTcnl1czFhTHU3V1cyMzJXbkV0cC15dHh0Q01FNFRtOXNrM2JPUUpkdTZqUWlkejZDeVhiUGJmNVU2NldfZG5XemVtdk5Wc0lVbGJLQ2g3N3gxNWdfQUE0YlN3dDZ5a2QxRWFibnF0M1pHR1hvSVRwbGtVR1dYeHJ6Um9YNTZtNzlRMDBSRGlRM2hSUFBqVnZBWTJ0WXFPeHpUcnZRQUlYMUFMQQ?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiywFBVV95cUxPVW5wVDJrbjViX2xvVEpFU2lQMUUyaE5IOHRFdTNLb0FTcnl1czFhTHU3V1cyMzJXbkV0cC15dHh0Q01FNFRtOXNrM2JPUUpkdTZqUWlkejZDeVhiUGJmNVU2NldfZG5XemVtdk5Wc0lVbGJLQ2g3N3gxNWdfQUE0YlN3dDZ5a2QxRWFibnF0M1pHR1hvSVRwbGtVR1dYeHJ6Um9YNTZtNzlRMDBSRGlRM2hSUFBqVnZBWTJ0WXFPeHpUcnZRQUlYMUFMQQ?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 20:32:41 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Merry but moderate: US consumers bring wellness mindset to holidays  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Italy government wins budget confidence vote after voter-friendly revisions - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3J0MUFqdFU3b1RHaThJQWpfX21nbFV6WnFVc2JMaVNHbnFPUFd3b2VaM19UNVFsVmpIU09pWEMxVjVJTEUtTGdfNFk0SFNNYXZLLWNyUzV0LVdydnZaUDFJZEVHR216Tk5KSE45T3pERThBLTkxbWxoRUhXT01xenhEVHlkWGRtUmhWZlpBNVpyU0V3dEFQSWlGSzhkbHlqOWhMNnhxNEQ5N2xfdWgwNS1ZR1M1OUFr?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3J0MUFqdFU3b1RHaThJQWpfX21nbFV6WnFVc2JMaVNHbnFPUFd3b2VaM19UNVFsVmpIU09pWEMxVjVJTEUtTGdfNFk0SFNNYXZLLWNyUzV0LVdydnZaUDFJZEVHR216Tk5KSE45T3pERThBLTkxbWxoRUhXT01xenhEVHlkWGRtUmhWZlpBNVpyU0V3dEFQSWlGSzhkbHlqOWhMNnhxNEQ5N2xfdWgwNS1ZR1M1OUFr?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 19:57:48 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Italy government wins budget confidence vote after voter-friendly revisions  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Anglo American halts discharges from Los Bronces mine into Chile's San Francisco estuary - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxPQWNSaWlTNU1SZl9PeVdnME5JRExDYkpqSnhZWmhTNV9mb3VqZWdHUzJ0d3E5SVljZlN2QzJJRjh3RllHMXZYN1o0c3hjTm82QUc3OWx2NVlwV00tVzNXbkR6NEFFMDhkMEt0YU5RNE9WYURfam5Ba1FUVVcyT2x3U0xmbjNtSE5uLW81bllqLXpLalFDU2hMLU9tbWFsbktpbjJWVEk0THFlWUFtV2JQdmFFTmhTYzhJUVpuVlNfQWUtcDB3NktMOXBQQQ?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiywFBVV95cUxPQWNSaWlTNU1SZl9PeVdnME5JRExDYkpqSnhZWmhTNV9mb3VqZWdHUzJ0d3E5SVljZlN2QzJJRjh3RllHMXZYN1o0c3hjTm82QUc3OWx2NVlwV00tVzNXbkR6NEFFMDhkMEt0YU5RNE9WYURfam5Ba1FUVVcyT2x3U0xmbjNtSE5uLW81bllqLXpLalFDU2hMLU9tbWFsbktpbjJWVEk0THFlWUFtV2JQdmFFTmhTYzhJUVpuVlNfQWUtcDB3NktMOXBQQQ?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 19:56:13 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Anglo American halts discharges from Los Bronces mine into Chile's San Francisco estuary  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Puma turnaround troubles raise prospect of further cost cuts and investor support - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzllY3AxMUg2dXYwMVlRMmh4Q1hlanVKRWVxU1R4dHVuX1FQR1plME5tak02MTVBU0Q1dmZuTEdIZkhVTS1RQ25YRkZ6LWlUOUZIOVVWLThNQmxpWWVJbWwzdWtwUzYzNXprMWQ2aEtXVkgwY0UzdnQ5ckMwRVNpOGdLYm5FVFc4cFNURGdLZUpGYVoxZWV5Zml3WU5TTlFCdmRBQThUb205QXFCclVoZ3F4bU1TNWZuSTRqcGg2VmN3YURWUmc?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzllY3AxMUg2dXYwMVlRMmh4Q1hlanVKRWVxU1R4dHVuX1FQR1plME5tak02MTVBU0Q1dmZuTEdIZkhVTS1RQ25YRkZ6LWlUOUZIOVVWLThNQmxpWWVJbWwzdWtwUzYzNXprMWQ2aEtXVkgwY0UzdnQ5ckMwRVNpOGdLYm5FVFc4cFNURGdLZUpGYVoxZWV5Zml3WU5TTlFCdmRBQThUb205QXFCclVoZ3F4bU1TNWZuSTRqcGg2VmN3YURWUmc?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 18:35:34 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Puma turnaround troubles raise prospect of further cost cuts and investor support  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Boeing sees GE engine issue fix as key to 777X certification - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDcwUHctM0R3eW1xNjhoZE5wMWdzOVlacmR4R1B3WkNLXzAwamJDWFZyZ0xTNTc3QXI1ZFNWNzRnZTAzT1h4SXdEZ1dHOFc1ckxqY3VybnZpaWNjNDh2YWE3ZWFxeExrcDBWSWhsSlc5VVdvM3packhWbUU5QW9VSklFS0R3bDd0bVg4ZU52OGZvaG14UTBPcWoyM0NZVzRnM2FCaXlxNXFkU1N5Mzg0RjJjTzJhWXU0b1hkNA?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDcwUHctM0R3eW1xNjhoZE5wMWdzOVlacmR4R1B3WkNLXzAwamJDWFZyZ0xTNTc3QXI1ZFNWNzRnZTAzT1h4SXdEZ1dHOFc1ckxqY3VybnZpaWNjNDh2YWE3ZWFxeExrcDBWSWhsSlc5VVdvM3packhWbUU5QW9VSklFS0R3bDd0bVg4ZU52OGZvaG14UTBPcWoyM0NZVzRnM2FCaXlxNXFkU1N5Mzg0RjJjTzJhWXU0b1hkNA?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 18:25:48 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Boeing sees GE engine issue fix as key to 777X certification  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Anthropic unveils new safeguards to curb AI autonomy, self-improvement - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 18:21:00 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Anthropic unveils new safeguards to curb AI autonomy, self-improvement  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Mineralys wins US approval for uncontrolled high blood pressure drug - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxPZl93ajlDcWdpNG1fcW9GRnJETW9lMVFzeXNVTTBxa2NJVUtCNENWaEs4QldKYU5YOGVHNjhNQXlDYmIydXdTaS1WQ0dWcW1OWmlydkpQdHNPeV9lM0lZZGpaVVFKRzRuOWV2a2J1UDJOUF9JSldOTWtKWEtXR2pCOHRlOHJ2Qno4blV0dC1vNVY5TG96WjUzNHBuOGdfMFZBd1J4d3A5dC10Y0tNa0FRcGR2NDZJdlc3T0E?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiugFBVV95cUxPZl93ajlDcWdpNG1fcW9GRnJETW9lMVFzeXNVTTBxa2NJVUtCNENWaEs4QldKYU5YOGVHNjhNQXlDYmIydXdTaS1WQ0dWcW1OWmlydkpQdHNPeV9lM0lZZGpaVVFKRzRuOWV2a2J1UDJOUF9JSldOTWtKWEtXR2pCOHRlOHJ2Qno4blV0dC1vNVY5TG96WjUzNHBuOGdfMFZBd1J4d3A5dC10Y0tNa0FRcGR2NDZJdlc3T0E?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 18:14:48 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Mineralys wins US approval for uncontrolled high blood pressure drug  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[UN food agency chief pledges action to stop famine reaching parts of South Sudan - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2s1c2dxZWpIZ3ZGYjhhamJ4VkJSTGtIS0Fac1p5VFhQek1NMGpXZ3UxcW1JWmpwbU9sT0NJbTg5SmVhdndnYVJoRHRoR0RYUHc5NjBhbC1udTZTQk9ILVdGOG1scVVJaW5XVnJUU3EwcUJ6UGNyTU95S2t0Rl9PeER6b2pCTXM3MmxLeG4yZW5ET1l4bE1WSGZSa2NZSTBhTUQwejE5RnZ5QWFPbWpQN2Y0RUZXa3lDR2VROUxwQWxXUkI3SC1PYlUtUQ?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2s1c2dxZWpIZ3ZGYjhhamJ4VkJSTGtIS0Fac1p5VFhQek1NMGpXZ3UxcW1JWmpwbU9sT0NJbTg5SmVhdndnYVJoRHRoR0RYUHc5NjBhbC1udTZTQk9ILVdGOG1scVVJaW5XVnJUU3EwcUJ6UGNyTU95S2t0Rl9PeER6b2pCTXM3MmxLeG4yZW5ET1l4bE1WSGZSa2NZSTBhTUQwejE5RnZ5QWFPbWpQN2Y0RUZXa3lDR2VROUxwQWxXUkI3SC1PYlUtUQ?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 17:16:00 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] UN food agency chief pledges action to stop famine reaching parts of South Sudan  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[Prio, PetroChina, TotalEnergies, ExxonMobil win Brazil oil cargo auction - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxua2YtUXdzNkU5RzVhamJCN2l2cXktZjlpeEdLWU1WenY1cXk1eEFkeEE2a1VLUk5QQVpKdnJUWnRJZkdFU3pRMzJtNFdTUUgzMF80b3cwVTZjRWNFYlNqcm4tQmdBZmhNMXFlTTliRUNGRmpRTWNxbjZWQ3FLYm4za1BTeFJvUm1URDJnU2hna2p1ZlEtMkIyOHA1cmk2YUJJUUxlTHZzNS0yMFJZdXBTYXIwTFdFTnczN0JB?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxua2YtUXdzNkU5RzVhamJCN2l2cXktZjlpeEdLWU1WenY1cXk1eEFkeEE2a1VLUk5QQVpKdnJUWnRJZkdFU3pRMzJtNFdTUUgzMF80b3cwVTZjRWNFYlNqcm4tQmdBZmhNMXFlTTliRUNGRmpRTWNxbjZWQ3FLYm4za1BTeFJvUm1URDJnU2hna2p1ZlEtMkIyOHA1cmk2YUJJUUxlTHZzNS0yMFJZdXBTYXIwTFdFTnczN0JB?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 17:13:23 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] Prio, PetroChina, TotalEnergies, ExxonMobil win Brazil oil cargo auction  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[EXCLUSIVE: US bank regulators shelve long-awaited liquidity rules, sources say - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmFRSmpiblJWN25iZTg2MEJUdE9GMHRXYVJfRC1LaEtYRjZVU2RUOWZBTlcyLW5DQm5BQzhSX3FxcUJSdl9zbnh6eXBRSXd0TXpjcTNHSjI4dWxJS3l4TlE5Z2o0SjU4SzJjVnEwM2RvM3ZEN1VvNE8tVUJlN2pLMHVSSHRMREZWNVJBWGd2S2hEY0pwZXQ0aFk0a3JPYzd6SFdlS1hiNjNfNGZ6VjdNemNsREp3enVYeFBr?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmFRSmpiblJWN25iZTg2MEJUdE9GMHRXYVJfRC1LaEtYRjZVU2RUOWZBTlcyLW5DQm5BQzhSX3FxcUJSdl9zbnh6eXBRSXd0TXpjcTNHSjI4dWxJS3l4TlE5Z2o0SjU4SzJjVnEwM2RvM3ZEN1VvNE8tVUJlN2pLMHVSSHRMREZWNVJBWGd2S2hEY0pwZXQ0aFk0a3JPYzd6SFdlS1hiNjNfNGZ6VjdNemNsREp3enVYeFBr?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 17:01:55 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] EXCLUSIVE: US bank regulators shelve long-awaited liquidity rules, sources say  Reuters]]></description>
-        </item>
-        <item>
-            <title><![CDATA[AT&T to invest $75 million in cybersecurity efforts to resolve US probe - Reuters]]></title>
-            <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZEh4SVcwU2Juby01TjVUVmU2ZHpEcnFIdzJfamxfS29wUGhUNFEzTGozU09TamtiRUpmUGZnZnc4NXlVWHBkX0paZUhaUnVnU2tGRENFaFBGbDMzdjBsRjJsWUI2d2k1QXdHeDlwTnV2Wk5TMFdFTDlNd2ZJaXBhc25lbS1rSFNQQ3RYRzFsU081SWFJLXgtZFJqaDRUSDdBd3hLZHlVdjYyZHo3S0YzZFVfczRWM3BRTlBZ?oc=5</link>
-            <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZEh4SVcwU2Juby01TjVUVmU2ZHpEcnFIdzJfamxfS29wUGhUNFEzTGozU09TamtiRUpmUGZnZnc4NXlVWHBkX0paZUhaUnVnU2tGRENFaFBGbDMzdjBsRjJsWUI2d2k1QXdHeDlwTnV2Wk5TMFdFTDlNd2ZJaXBhc25lbS1rSFNQQ3RYRzFsU081SWFJLXgtZFJqaDRUSDdBd3hLZHlVdjYyZHo3S0YzZFVfczRWM3BRTlBZ?oc=5</guid>
-            <pubDate>Mon, 21 Dec 2026 16:53:25 GMT</pubDate>
-            <description><![CDATA[[Reuters Business] AT&T to invest $75 million in cybersecurity efforts to resolve US probe  Reuters]]></description>
+            <pubDate>Tue, 22 Dec 2026 08:41:47 GMT</pubDate>
+            <description><![CDATA[[Reuters Business] 阿斯利康放弃实验性癌症药物计划； 狼疮药物试验成功 路透]]></description>
         </item>
     </channel>
 </rss>
